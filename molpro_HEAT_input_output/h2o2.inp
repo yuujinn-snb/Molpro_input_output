@@ -1,0 +1,21 @@
+***, h2o2
+memory,1000,m
+geometry={
+o1;
+o2, o1, roo;
+h1, o1, roh, o2, hhoo;
+h2, o2, roh, o1, hhoo, h1, hhooh;
+}
+
+roo = 1.44952 ang
+roh = 0.96096 ang
+hhoo = 100.00 degree
+hhooh = 112.44 degree
+
+basis = aug-cc-pCVTZ
+hf
+{rmp2;core}
+{uccsd(t);core}
+{uccsd(t)-f12,df_basis=cc-pCVQZ-F12/mp2fit,df_basis_exch=cc-pCVQZ-F12/JKFIT,ri_basis=cc-pCVQZ-F12/jkfit;core}
+{uccsd(t)-f12,ansatz=3*a(d),df_basis=cc-pCVQZ-F12/mp2fit,df_basis_exch=cc-pCVQZ-F12/JKFIT,ri_basis=cc-pCVQZ-F12/jkfit;core}
+---

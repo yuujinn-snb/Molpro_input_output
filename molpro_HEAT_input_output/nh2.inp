@@ -1,0 +1,15 @@
+***, nh2
+memory,1000,m
+geometry={
+n;
+h1,n,r;
+h2,n,r,h1,h}
+r= 1.02259 ang
+h= 102.89 degree
+basis = aug-cc-pCVTZ
+hf
+{rmp2;core}
+{uccsd(t);core}
+{uccsd(t)-f12,df_basis=cc-pCVQZ-F12/mp2fit,df_basis_exch=cc-pCVQZ-F12/JKFIT,ri_basis=cc-pCVQZ-F12/jkfit;core}
+{uccsd(t)-f12,ansatz=3*a(d),df_basis=cc-pCVQZ-F12/mp2fit,df_basis_exch=cc-pCVQZ-F12/JKFIT,ri_basis=cc-pCVQZ-F12/jkfit;core}
+---

@@ -1,0 +1,29 @@
+***, Mn
+memory,1000,m
+geometry={Mn}
+
+basis=cc-pVTZ
+
+!{rhf; wf,charge=5; print,orbitals}
+{uhf; wf,sym=1,spin=5,charge=0; print,orbitals}
+
+{mcscf
+ close,3,2,2,0,2,0,0,0
+ occ,6,2,2,1,2,1,1,0
+ wf,sym=1,spin=5,charge=0
+ ORBPRINT
+ canonical
+}
+
+{rhf
+ wf,sym=1,spin=5,charge=0
+ start,2140.2
+ !maxit,0
+ print,orbitals
+}
+{uccsd;core 3,2,2,0,2,0,0,0}
+{uccsd(t);core 3,2,2,0,2,0,0,0}
+---
+{uccsd(t)-f12,df_basis=cc-pCVQZ-F12/mp2fit,df_basis_exch=cc-pCVQZ-F12/JKFIT,ri_basis=cc-pCVQZ-F12/jkfit;core 3}
+{uccsd(t)-f12,ansatz=3*a(d);core}
+---

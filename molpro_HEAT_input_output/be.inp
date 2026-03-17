@@ -1,0 +1,11 @@
+***, be2
+memory,1000,m
+geometry={be1;be2,be1,r}
+r=        2.453603 ang
+basis = cc-pVTZ
+hf
+mp2
+{ccsd(t);}
+{ccsd(t)-f12;}
+{ccsd(t)-f12,ansatz=3*a(d);core}
+---

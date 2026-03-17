@@ -1,0 +1,11 @@
+***, cn
+memory,1000,m
+geometry={c;n,c,r}
+r= 1.16739 ang
+basis = aug-cc-pCVTZ
+{rhf; wf,spin=1}
+{rmp2;core}
+{uccsd(t);core}
+{uccsd(t)-f12,df_basis=cc-pCVQZ-F12/mp2fit,df_basis_exch=cc-pCVQZ-F12/JKFIT,ri_basis=cc-pCVQZ-F12/jkfit;core}
+{uccsd(t)-f12,ansatz=3*a(d),df_basis=cc-pCVQZ-F12/mp2fit,df_basis_exch=cc-pCVQZ-F12/JKFIT,ri_basis=cc-pCVQZ-F12/jkfit;core}
+---

@@ -1,0 +1,10 @@
+***, h
+memory,1000,m
+geometry={h}
+basis = aug-cc-pCVTZ
+hf
+{rmp2;core}
+{uccsd(t);core}
+{uccsd(t)-f12,df_basis=cc-pCVQZ-F12/mp2fit,df_basis_exch=cc-pCVQZ-F12/JKFIT,ri_basis=cc-pCVQZ-F12/jkfit;core}
+{uccsd(t)-f12,ansatz=3*a(d),df_basis=cc-pCVQZ-F12/mp2fit,df_basis_exch=cc-pCVQZ-F12/JKFIT,ri_basis=cc-pCVQZ-F12/jkfit;core}
+---

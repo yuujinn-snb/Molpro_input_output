@@ -1,0 +1,951 @@
+
+ Primary working directories    : /tmp/masahito
+ Secondary working directories  : /tmp/masahito
+ Wavefunction directory         : /home/masahito/wfu/
+ Main file repository           : /tmp/masahito/
+
+ SHA1      : 2a61902bb8da2b22da9e50fa118b040149413476
+ NAME      : 2015.1.27
+ ARCHNAME  : linux/x86_64
+ FC        : /opt/intel/composer_xe_2015.1.133/bin/intel64/ifort
+ BLASLIB   : -Wl,-_start-group /opt/intel/mkl/lib/intel64/libmkl_intel_ilp64.a /opt/intel/mkl/lib/intel64/libmkl_intel_thread.a /opt/intel/mkl/lib/intel64/libmkl_core.a -Wl,-_end-group
+ id        : trg
+
+ Nodes     nprocs
+ titan1       1
+
+ Using customized tuning parameters: mindgm=1; mindgv=20; mindgc=4; mindgr=1; noblas=0; minvec=7
+ default implementation of scratch files=df  
+
+ ***,o2
+ gparam,ibank=1
+ memory,1000,m
+ geometry={o1;o2,o1,r}
+ r=        1.20577 ang
+ basis = aug-cc-pCVTZ
+ {rhf; wf,spin=2}
+ {rmp2;core}
+ {uccsd(t);core}
+ {uccsd(t)-f12,df_basis=cc-pCVQZ-F12/mp2fit,df_basis_exch=cc-pCVQZ-F12/JKFIT,ri_basis=cc-pCVQZ-F12/jkfit;core}
+ {uccsd(t)-f12,ansatz=3*a(d),df_basis=cc-pCVQZ-F12/mp2fit,df_basis_exch=cc-pCVQZ-F12/JKFIT,ri_basis=cc-pCVQZ-F12/jkfit;core}
+
+ Variables initialized (889), CPU time= 0.02 sec
+ Commands  initialized (702), CPU time= 0.01 sec, 572 directives.
+ Default parameters read. Elapsed time= 0.09 sec
+
+ Checking input...
+ Passed
+1
+
+
+                                         ***  PROGRAM SYSTEM MOLPRO  ***
+                                       Copyright, TTI GmbH Stuttgart, 2015
+                                    Version 2015.1 linked Nov 22 2017 10:14:24
+
+
+ **********************************************************************************************************************************
+ LABEL *   o2                                                                            
+  64 bit serial version                                                                  DATE: 21-Feb-25          TIME: 15:47:33  
+ **********************************************************************************************************************************
+
+ SHA1:             2a61902bb8da2b22da9e50fa118b040149413476
+ **********************************************************************************************************************************
+
+ MOLPRO SYSTEM PARAMETERS:
+
+ LSEG     =   128   INTREL   =     1   IVECT    =     1   MINVEC   =     7   IBANK    =     1   LTRACK   =  4096
+ LTR      =     1   NCPUS    =     1   NOBUFF   =     0   IASYN    =     0   NCACHE   = 16384   MXMBLK   =    64
+ MXMBLN   =    64   MINBR1   =  1000   NCHUNK1  =     1   LENBUF   = 32768   NTR      = 32768   MXDMP    =     3
+ UNROLL   =     2   NOBLAS   =     0   MINDGM   =     1   MINDGV   =    20   MINDGL   =     4   MINDGR   =     1
+ MINDGC   =     4   MINDGF   =  5000   MFLOPDGM = 10000   MFLOPDGV =  4000   MFLOPMXM =  5000   MFLOPMXV =  4000
+ MPPLAT   =     3   MPPSPEED =  1600   MXMALAT  =     6   OLDDIAG2 =     0   MINCUDA  =   500   MINDGM2  =    90
+ DSYEVD   =     3   DSYEVDG  =     3
+ 
+ SETTING R              =         1.20577000  ANG                             
+
+ Variable memory set to 1000000000 words,  buffer space   230000 words
+
+ SETTING BASIS          =    AUG-CC-PCVTZ
+
+
+ Recomputing integrals since basis changed
+
+
+ Using spherical harmonics
+
+ Library entry O      S aug-cc-pCVTZ         selected for orbital group  1
+ Library entry O      P aug-cc-pCVTZ         selected for orbital group  1
+ Library entry O      D aug-cc-pCVTZ         selected for orbital group  1
+ Library entry O      F aug-cc-pCVTZ         selected for orbital group  1
+
+
+ PROGRAM * SEWARD (Integral evaluation for generally contracted gaussian basis sets)     Author: Roland Lindh, 1990
+
+ Geometry written to block  1 of record 700
+
+ Orientation using atomic masses  
+ Molecule type: Linear
+ Symmetry elements: X,Y,Z
+ Rotational constants:      43.4524772     43.4524772      0.0000000 GHz  (calculated with average atomic masses)
+
+ Point group  D2h 
+
+
+
+ ATOMIC COORDINATES
+
+ NR  ATOM    CHARGE       X              Y              Z
+
+   1  O1      8.00    0.000000000    0.000000000   -1.139287535
+   2  O2      8.00    0.000000000    0.000000000    1.139287535
+
+ Bond lengths in Bohr (Angstrom)
+
+ 1-2  2.278575069
+     ( 1.205770000)
+
+ NUCLEAR CHARGE:                   16
+ NUMBER OF PRIMITIVE AOS:         162
+ NUMBER OF SYMMETRY AOS:          142
+ NUMBER OF CONTRACTIONS:          118   (  25Ag  +  14B3u +  14B2u +   6B1g +  25B1u +  14B2g +  14B3g +   6Au  )
+ NUMBER OF CORE ORBITALS:           2   (   1Ag  +   0B3u +   0B2u +   0B1g +   1B1u +   0B2g +   0B3g +   0Au  )
+ NUMBER OF VALENCE ORBITALS:        8   (   2Ag  +   1B3u +   1B2u +   0B1g +   2B1u +   1B2g +   1B3g +   0Au  )
+
+
+ NUCLEAR REPULSION ENERGY   28.08772942
+
+ EXTRA SYMMETRY OF AOS IN SYMMETRY 1:   1 1 1 1 1 1 1 1 1 1   1 1 1 1 2 1 2 1 2 1   2 1 2 1 2
+ EXTRA SYMMETRY OF AOS IN SYMMETRY 2:   1 1 1 1 1 1 1 1 1 1   1 2 1 2
+ EXTRA SYMMETRY OF AOS IN SYMMETRY 3:   1 1 1 1 1 1 1 1 1 1   1 2 1 2
+ EXTRA SYMMETRY OF AOS IN SYMMETRY 5:   1 1 1 1 1 1 1 1 1 1   1 1 1 1 2 1 2 1 2 1   2 1 2 1 2
+ EXTRA SYMMETRY OF AOS IN SYMMETRY 6:   1 1 1 1 1 1 1 1 1 1   1 2 1 2
+ EXTRA SYMMETRY OF AOS IN SYMMETRY 7:   1 1 1 1 1 1 1 1 1 1   1 2 1 2
+
+ Eigenvalues of metric
+
+         1 0.216E-02 0.125E-01 0.191E-01 0.275E-01 0.617E-01 0.104E+00 0.224E+00 0.292E+00
+         2 0.269E-01 0.162E+00 0.215E+00 0.381E+00 0.415E+00 0.503E+00 0.699E+00 0.104E+01
+         3 0.269E-01 0.162E+00 0.215E+00 0.381E+00 0.415E+00 0.503E+00 0.699E+00 0.104E+01
+         4 0.292E+00 0.476E+00 0.812E+00 0.121E+01 0.176E+01 0.281E+01
+         5 0.193E-03 0.161E-02 0.227E-02 0.124E-01 0.251E-01 0.812E-01 0.111E+00 0.122E+00
+         6 0.439E-02 0.203E-01 0.637E-01 0.113E+00 0.343E+00 0.363E+00 0.397E+00 0.562E+00
+         7 0.439E-02 0.203E-01 0.637E-01 0.113E+00 0.343E+00 0.363E+00 0.397E+00 0.562E+00
+         8 0.122E+00 0.187E+00 0.591E+00 0.847E+00 0.113E+01 0.177E+01
+
+
+ Contracted 2-electron integrals neglected if value below      1.0D-11
+ AO integral compression algorithm  1   Integral accuracy      1.0D-11
+
+     26.214 MB (compressed) written to integral file ( 48.2%)
+
+
+ NUMBER OF SORTED TWO-ELECTRON INTEGRALS:    3264824.     BUFFER LENGTH:  32768
+ NUMBER OF SEGMENTS:   1  SEGMENT LENGTH:    3264824      RECORD LENGTH: 524288
+
+ Memory used in sort:       3.82 MW
+
+ SORT1 READ     6791608. AND WROTE     2729736. INTEGRALS IN      8 RECORDS. CPU TIME:     0.23 SEC, REAL TIME:     0.26 SEC
+ SORT2 READ     2729736. AND WROTE     3264824. INTEGRALS IN    100 RECORDS. CPU TIME:     0.16 SEC, REAL TIME:     0.19 SEC
+
+ FILE SIZES:   FILE 1:    46.4 MBYTE,  FILE 4:    33.6 MBYTE,   TOTAL:     80.0 MBYTE
+
+ OPERATOR DM      FOR CENTER  0  COORDINATES:    0.000000    0.000000    0.000000
+
+
+ **********************************************************************************************************************************
+ DATASETS  * FILE   NREC   LENGTH (MB)   RECORD NAMES
+              1      19       33.09       500      610      700      900      950      970     1000      129      960     1100   
+                                          VAR    BASINP    GEOM    SYMINP    ZMAT    AOBASIS   BASIS     P2S    ABASIS      S 
+                                         1400     1410     1200     1210     1080     1600     1650     1300     1700   
+                                           T        V       H0       H01     AOSYM     SMH    MOLCAS    ERIS     OPER   
+
+ PROGRAMS   *        TOTAL       INT
+ CPU TIMES  *         1.83      1.66
+ REAL TIME  *         2.95 SEC
+ DISK USED  *        80.34 MB      
+ **********************************************************************************************************************************
+
+
+ PROGRAM * RHF-SCF (OPEN SHELL)       Authors: W. Meyer, H.-J. Werner
+
+
+ NUMBER OF ELECTRONS:       9+    7-
+ CONVERGENCE THRESHOLDS:    1.00E-05 (Density)    1.00E-07 (Energy)
+ MAX. NUMBER OF ITERATIONS:       60
+ INTERPOLATION TYPE:            DIIS
+ INTERPOLATION STEPS:              2 (START)      1 (STEP)
+ LEVEL SHIFTS:                 -0.60 (CLOSED) -0.30 (OPEN) 
+
+
+
+ Orbital guess generated from atomic densities. Full valence occupancy:    3   1   1   0   3   1   1   0
+
+
+ Molecular orbital dump at record        2100.2
+
+ Initial alpha occupancy:   3   1   1   0   2   1   1   0
+ Initial beta  occupancy:   3   1   1   0   2   0   0   0
+ Wave function symmetry:    4
+
+ ITERATION    DDIFF          GRAD             ENERGY        2-EL.EN.            DIPOLE MOMENTS         DIIS   ORB.
+    1      0.000D+00      0.000D+00      -149.62059548    164.938776    0.00000    0.00000    0.00000    0    start
+    2      0.000D+00      0.164D-01      -149.65394158    167.900172    0.00000    0.00000    0.00000    1    diag,B
+    3      0.102D-01      0.330D-02      -149.65512708    167.829521    0.00000    0.00000    0.00000    2    diag,B
+    4      0.222D-02      0.969D-03      -149.65543966    167.880608    0.00000    0.00000    0.00000    3    diag,B
+    5      0.125D-02      0.304D-03      -149.65548339    167.890183    0.00000    0.00000    0.00000    4    diag,B
+    6      0.544D-03      0.742D-04      -149.65548579    167.889121    0.00000    0.00000    0.00000    5    diag,B
+    7      0.128D-03      0.178D-04      -149.65548592    167.888026    0.00000    0.00000    0.00000    6    fixocc
+    8      0.427D-04      0.446D-05      -149.65548593    167.887818    0.00000    0.00000    0.00000    7    diag,B
+    9      0.127D-04      0.747D-06      -149.65548593    167.887797    0.00000    0.00000    0.00000    8    diag,B
+   10      0.271D-05      0.162D-06      -149.65548593    167.887796    0.00000    0.00000    0.00000    0    orth
+
+ Final alpha occupancy:   3   1   1   0   2   1   1   0
+ Final beta  occupancy:   3   1   1   0   2   0   0   0
+
+ !RHF STATE 1.4 Energy               -149.655485930967
+ Nuclear energy                        28.08772942
+ One-electron energy                 -261.68711343
+ Two-electron energy                   83.94389808
+ Virial quotient                       -1.00172319
+ !RHF STATE 1.4 Dipole moment           0.00000000     0.00000000     0.00000000
+ Dipole moment /Debye                   0.00000000     0.00000000     0.00000000
+
+ Orbital energies:
+
+         1.1          2.1          3.1          4.1          5.1
+    -20.732554    -1.652756    -0.737045     0.141107     0.202834
+
+         1.2          2.2          3.2
+     -0.706940     0.150934     0.750679
+
+         1.3          2.3          3.3
+     -0.706940     0.150934     0.750679
+
+         1.4          2.4
+      0.565185     1.838443
+
+         1.5          2.5          3.5          4.5
+    -20.731599    -1.099911     0.098267     0.318321
+
+         1.6          2.6          3.6
+     -0.531915     0.199368     0.801431
+
+         1.7          2.7          3.7
+     -0.531915     0.199368     0.801431
+
+         1.8          2.8
+      0.790029     2.149330
+
+ HOMO      1.6    -0.531915 =     -14.4741eV
+ LUMO      3.5     0.098267 =       2.6740eV
+ LUMO-HOMO         0.630182 =      17.1481eV
+
+
+ **********************************************************************************************************************************
+ DATASETS  * FILE   NREC   LENGTH (MB)   RECORD NAMES
+              1      19       33.09       500      610      700      900      950      970     1000      129      960     1100   
+                                          VAR    BASINP    GEOM    SYMINP    ZMAT    AOBASIS   BASIS     P2S    ABASIS      S 
+                                         1400     1410     1200     1210     1080     1600     1650     1300     1700   
+                                           T        V       H0       H01     AOSYM     SMH    MOLCAS    ERIS     OPER   
+
+              2       4        2.83       700     1000      520     2100   
+                                         GEOM     BASIS   MCVARS     RHF  
+
+ PROGRAMS   *        TOTAL       RHF       INT
+ CPU TIMES  *         1.96      0.13      1.66
+ REAL TIME  *         3.10 SEC
+ DISK USED  *        80.34 MB      
+ **********************************************************************************************************************************
+
+
+ PROGRAM * RMP2 (Restricted open-shell)     Authors: H.-J. Werner, 2001
+
+
+ Convergence thresholds:  THRVAR = 1.00D-08  THRDEN = 1.00D-06
+
+ Number of closed-shell orbitals:   7 (   3   1   1   0   2   0   0   0 )
+ Number of active  orbitals:        2 (   0   0   0   0   0   1   1   0 )
+ Number of external orbitals:     109 (  22  13  13   6  23  13  13   6 )
+
+ Reading UHF information from record   2100.2
+
+                               TOTAL       A-A         B-B         A-B
+ Pair energies:            -0.58055214 -0.07096637 -0.08073772 -0.42884805
+ Singles energies:         -0.01381534 -0.00666409 -0.00715125
+
+ Reference energy                    -149.655485930967
+ Correlation energy                    -0.594367471982
+ !RMP2 STATE 1.4 Energy              -150.249853402949
+
+
+ **********************************************************************************************************************************
+ DATASETS  * FILE   NREC   LENGTH (MB)   RECORD NAMES
+              1      19       33.09       500      610      700      900      950      970     1000      129      960     1100   
+                                          VAR    BASINP    GEOM    SYMINP    ZMAT    AOBASIS   BASIS     P2S    ABASIS      S 
+                                         1400     1410     1200     1210     1080     1600     1650     1300     1700   
+                                           T        V       H0       H01     AOSYM     SMH    MOLCAS    ERIS     OPER   
+
+              2       4        2.83       700     1000      520     2100   
+                                         GEOM     BASIS   MCVARS     RHF  
+
+ PROGRAMS   *        TOTAL      RMP2       RHF       INT
+ CPU TIMES  *         2.03      0.06      0.13      1.66
+ REAL TIME  *         3.17 SEC
+ DISK USED  *        80.34 MB      
+ **********************************************************************************************************************************
+
+
+ PROGRAM * CCSD (Unrestricted open-shell coupled cluster)     Authors: C. Hampel, H.-J. Werner, 1991, M. Deegan, P.J. Knowles, 1992
+
+
+ Convergence thresholds:  THRVAR = 1.00D-08  THRDEN = 1.00D-06
+
+ CCSD(T)     terms to be evaluated (factor= 1.000)
+
+
+ Number of closed-shell orbitals:   7 (   3   1   1   0   2   0   0   0 )
+ Number of active  orbitals:        2 (   0   0   0   0   0   1   1   0 )
+ Number of external orbitals:     109 (  22  13  13   6  23  13  13   6 )
+
+ Memory could be reduced to 3.53 Mwords without degradation in triples
+
+ Number of N-1 electron functions:              16
+ Number of N-2 electron functions:             120
+ Number of singly external CSFs:               304
+ Number of doubly external CSFs:            149600
+ Total number of CSFs:                      149904
+
+ Molecular orbitals read from record     2100.2  Type=RHF/CANONICAL (state 1.4)
+
+ Integral transformation finished. Total CPU:   0.05 sec, npass=  1  Memory used:   0.68 MW
+
+ Starting RMP2 calculation
+
+ ITER.      SQ.NORM     CORR.ENERGY   TOTAL ENERGY   ENERGY CHANGE        DEN1      VAR(S)    VAR(P)  DIIS     TIME
+   1      1.13118744    -0.59296190  -150.24844783    -0.59296190    -0.00125554  0.45D-04  0.44D-03  1  1     0.06
+   2      1.13254491    -0.59432613  -150.24981206    -0.00136422    -0.00000635  0.11D-06  0.30D-05  2  2     0.07
+   3      1.13262189    -0.59436839  -150.24985432    -0.00004226    -0.00000006  0.77D-09  0.23D-07  3  3     0.07
+   4      1.13262302    -0.59436760  -150.24985353     0.00000079    -0.00000000  0.10D-10  0.17D-09  4  4     0.08
+
+ Norm of t1 vector:      0.08844752      S-energy:    -0.01381535      T1 diagnostic:  0.00090572
+ Norm of t2 vector:      0.35327051      P-energy:    -0.58055224
+                                         Alpha-Beta:  -0.42884821
+                                         Alpha-Alpha: -0.07096634
+                                         Beta-Beta:   -0.08073770
+
+ Spin contamination <S**2-Sz**2-Sz>     0.00921925
+  Reference energy                   -149.655485930967
+  RHF-RMP2 correlation energy          -0.594367597100
+ !RHF-RMP2 energy                    -150.249853528066
+
+ Starting UCCSD calculation
+
+ ITER.      SQ.NORM     CORR.ENERGY   TOTAL ENERGY   ENERGY CHANGE        DEN1      VAR(S)    VAR(P)  DIIS     TIME
+   1      1.10761483    -0.56049680  -150.21598273    -0.56049680    -0.01901349  0.17D-02  0.36D-02  1  1     0.27
+   2      1.11718284    -0.57632056  -150.23180649    -0.01582375    -0.00105555  0.91D-04  0.27D-03  2  2     0.45
+   3      1.11899207    -0.57724235  -150.23272828    -0.00092179    -0.00007657  0.10D-04  0.22D-04  3  3     0.63
+   4      1.12003029    -0.57779658  -150.23328251    -0.00055424    -0.00000543  0.77D-06  0.17D-05  4  4     0.82
+   5      1.12021912    -0.57783899  -150.23332492    -0.00004241    -0.00000050  0.47D-07  0.17D-06  5  5     0.99
+   6      1.12026263    -0.57784396  -150.23332989    -0.00000497    -0.00000004  0.54D-08  0.12D-07  6  6     1.17
+   7      1.12026684    -0.57784568  -150.23333161    -0.00000171    -0.00000000  0.41D-09  0.12D-08  6  2     1.35
+   8      1.12026829    -0.57784582  -150.23333175    -0.00000014    -0.00000000  0.47D-10  0.66D-10  6  1     1.53
+
+ Norm of t1 vector:      0.08706066      S-energy:    -0.01213292      T1 diagnostic:  0.00686454
+                                                                       D1 diagnostic:  0.01450191
+ Norm of t2 vector:      0.33569142      P-energy:    -0.56571290
+                                         Alpha-Beta:  -0.43391867
+                                         Alpha-Alpha: -0.06429483
+                                         Beta-Beta:   -0.06749940
+
+ Doubles amplitudes (print threshold =  0.500E-01):
+
+         I         J         SYM. A    SYM. B    A         B      T(IJ, AB) [Beta-Beta]
+
+         5         4         6         7         1         1      0.09844400
+         5         4         7         6         1         1     -0.09844400
+ 
+         I         J         SYM. A    SYM. B    A         B      T(IJ, AB) [Alpha-Beta]
+
+         3         4         5         6         3         1     -0.05091324
+         3         5         5         7         3         1     -0.05091324
+
+ Spin contamination <S**2-Sz**2-Sz>     0.00394835
+
+ Memory could be reduced to 3.87 Mwords without degradation in triples
+ 
+
+  Correlated core orbitals:             1.1       1.5
+  Orbital energies:                   -20.7531  -20.7525
+ 
+  UCCSD core-core energy               -0.073795775469
+  UCCSD core-valence energy            -0.034419369569
+  UCCSD valence correlation energy     -0.469630674674
+ 
+
+ RESULTS
+ =======
+
+  Reference energy                   -149.655485930967
+  UCCSD singles energy                 -0.012132922717
+  UCCSD pair energy                    -0.565712896995
+  UCCSD correlation energy             -0.577845819712
+  Triples (T) contribution             -0.021763628641
+  Total correlation energy             -0.599609448354
+ 
+  RHF-UCCSD energy                   -150.233331750679
+  RHF-UCCSD[T] energy                -150.254798046809
+  RHF-UCCSD-T energy                 -150.254624023493
+ !RHF-UCCSD(T) energy                -150.255095379320
+
+ Program statistics:
+
+ Available memory in ccsd:               999999162
+ Min. memory needed in ccsd:                468619
+ Max. memory used in ccsd:                  647724
+ Max. memory used in cckext:                537626 ( 8 integral passes)
+ Max. memory used in cckint:                682957 ( 1 integral passes)
+
+
+
+ **********************************************************************************************************************************
+ DATASETS  * FILE   NREC   LENGTH (MB)   RECORD NAMES
+              1      19       33.09       500      610      700      900      950      970     1000      129      960     1100   
+                                          VAR    BASINP    GEOM    SYMINP    ZMAT    AOBASIS   BASIS     P2S    ABASIS      S 
+                                         1400     1410     1200     1210     1080     1600     1650     1300     1700   
+                                           T        V       H0       H01     AOSYM     SMH    MOLCAS    ERIS     OPER   
+
+              2       4        2.83       700     1000      520     2100   
+                                         GEOM     BASIS   MCVARS     RHF  
+
+ PROGRAMS   *        TOTAL  UCCSD(T)      RMP2       RHF       INT
+ CPU TIMES  *         5.71      3.69      0.06      0.13      1.66
+ REAL TIME  *         7.20 SEC
+ DISK USED  *       102.54 MB      
+ **********************************************************************************************************************************
+
+
+ PROGRAM * CCSD (Unrestricted open-shell coupled cluster)     Authors: C. Hampel, H.-J. Werner, 1991, M. Deegan, P.J. Knowles, 1992
+
+                           UCCSD-F12 implementation by G. Knizia and H.-J. Werner, 2008
+
+                   Density fitting integral evaluation by F.R. Manby, 2003,2007, G. Knizia, 2010
+
+ Basis set AUG-CC-PVQZ/JKFIT generated.  Number of basis functions:   284 
+ Basis set AUG-CC-PWCVQZ-MP generated.   Number of basis functions:   444 
+
+ Convergence thresholds:  THRVAR = 1.00D-08  THRDEN = 1.00D-06
+
+ CCSD(T)     terms to be evaluated (factor= 1.000)
+
+
+ Number of closed-shell orbitals:   7 (   3   1   1   0   2   0   0   0 )
+ Number of active  orbitals:        2 (   0   0   0   0   0   1   1   0 )
+ Number of external orbitals:     109 (  22  13  13   6  23  13  13   6 )
+
+ Memory could be reduced to 3.72 Mwords without degradation in triples
+
+ Number of N-1 electron functions:              16
+ Number of N-2 electron functions:             120
+ Number of singly external CSFs:               304
+ Number of doubly external CSFs:            149600
+ Total number of CSFs:                      149904
+
+ Molecular orbitals read from record     2100.2  Type=RHF/CANONICAL (state 1.4)
+
+ Integral transformation finished. Total CPU:   0.05 sec, npass=  1  Memory used:   0.68 MW
+ 
+ Geminal basis:    OPTFULL  GEM_TYPE=SLATER  BETA=1.0  NGEM=6
+
+ Optimizing Gaussian exponents for each gem_beta
+
+ Geminal optimization for beta= 1.0000
+ Weight function:   m=0, omega= 1.4646
+
+ Augmented Hessian optimization of geminal fit. Trust ratio= 0.40000
+ Convergence reached after   2 iterations. Final gradient= 8.41D-16, Step= 4.29D-06, Delta= 1.28D-09
+ 
+ Alpha:                 0.19532     0.81920     2.85917     9.50073    35.69989   197.79328
+ Coeff:                 0.27070     0.30552     0.18297     0.10986     0.06810     0.04224
+ 
+ 
+ WFN_F12=FIX,EG    DECOUPLE_EXPL=F   HYBRID=0    NOX=F   SEMIINT_F12=T   CORE_SINGLES=F
+ 
+ AO(A)-basis ORBITAL           loaded. Number of functions:     118
+ RI(R)-basis AUG-CC-PVQZ/JKFIT loaded. Number of functions:     284
+ DF-basis AUG-CC-PVQZ/JKFIT    loaded. Number of functions:     284
+
+ Screening thresholds:   THRAO=  1.00D-10  THRMO=  1.00D-09  THRPROD=  1.00D-09
+                         THRSW=  1.00D-05  THROV=  1.00D-12  THRAOF12=   1.00D-08
+
+ CPU time for one-electron matrices               3.37 sec
+ 
+ Construction of ABS:
+ Pseudo-inverse stability          1.94E-11
+ Smallest eigenvalue of S          9.75E-06  (threshold= 1.00E-08)
+ Ratio eigmin/eigmax               1.55E-06  (threshold= 1.00E-09)
+ Smallest eigenvalue of S kept     9.75E-06  (threshold= 9.75E-06, 0 functions deleted, 284 kept)
+ 
+ Construction of CABS:
+ Pseudo-inverse stability          5.67E-09
+ Smallest eigenvalue of S          1.36E-08  (threshold= 1.00E-08)
+ Ratio eigmin/eigmax               1.36E-08  (threshold= 1.00E-09)
+ Smallest eigenvalue of S kept     1.36E-08  (threshold= 1.36E-08, 0 functions deleted, 284 kept)
+ 
+ CPU time for basis constructions                 0.33 sec
+ Fock operators(MO) rebuilt from dump record.
+ CPU time for fock operators                      0.03 sec
+ 
+                                      TOTAL          ALPHA          BETA    
+  Singles Contributions MO        -0.013815336   -0.006664089   -0.007151246
+  Singles Contributions CABS      -0.009409125   -0.006017955   -0.003391170
+  Pure DF-RHF relaxation          -0.009373143
+ 
+ CPU time for singles                             0.14 sec
+ 
+ AO(A)-basis ORBITAL           loaded. Number of functions:     118
+ RI(R)-basis AUG-CC-PVQZ/JKFIT loaded. Number of functions:     284
+ DF-basis AUG-CC-PWCVQZ-MP     loaded. Number of functions:     444
+
+ Screening thresholds:   THRAO=  1.00D-10  THRMO=  1.00D-09  THRPROD=  1.00D-09
+                         THRSW=  1.00D-05  THROV=  1.00D-12  THRAOF12=   1.00D-08
+
+ CPU time for transformed integrals               7.09 sec
+ CPU time for F12 matrices                        0.26 sec
+
+ Diagonal F12 ansatz with fixed amplitudes:   TS= 0.5000  TT= 0.2500  TN= 0.3750
+ 
+ ITER.     SQ.NORM      CORR.ENERGY   TOTAL ENERGY  ENERGY CHANGE      VAR         CPU   MICRO    DIIS
+   1      1.13745374    -0.66005955  -150.32491863    -6.6943E-01   1.30E-01      0.01  1  1  1   0  0
+   2      1.13188252    -0.65217435  -150.31703342     7.8852E-03   3.28E-04      0.01  0  0  0   1  1
+   3      1.13261504    -0.65295038  -150.31780946    -7.7604E-04   1.87E-06      0.02  0  0  0   2  2
+   4      1.13262051    -0.65295395  -150.31781303    -3.5702E-06   1.18E-08      0.02  0  0  0   3  3
+   5      1.13262220    -0.65295398  -150.31781305    -2.4920E-08   2.21E-11      0.03  0  0  0   4  4
+ 
+ - - Continuing with F12/conv. amplitude coupling turned on.
+ 
+   6      1.13267126    -0.65434879  -150.31920787    -1.3948E-03   1.01E-04      0.04  1  1  1   1  1
+   7      1.13266430    -0.65434756  -150.31920663     1.2311E-06   4.08E-09      0.04  1  1  1   2  2
+   8      1.13266439    -0.65434783  -150.31920690    -2.6642E-07   4.87E-12      0.05  1  1  1   3  3
+ 
+ CPU time for iterative RMP2-F12                  0.05 sec
+ 
+ 
+ DF-RMP2-F12 doubles corrections:
+ - - - - - - - - - - - - - - - - 
+  Approx.                             TOTAL           A-B            A-A            B-B    
+  RMP2-F12/3C(FIX)                -0.059984536   -0.054329671   -0.003804405   -0.001850460
+  RMP2-F12/3*C(FIX)               -0.058590686   -0.053599273   -0.003392739   -0.001598674
+  RMP2-F12/3*C(DX)                -0.060772248   -0.055516787   -0.003553943   -0.001701518
+  RMP2-F12/3*C(FIX,DX)            -0.068146260   -0.062266141   -0.003962777   -0.001917343
+ 
+ DF-RMP2-F12 doubles energies:
+ - - - - - - - - - - - - - - -
+  Approx.                             TOTAL           A-B            A-A            B-B    
+  RMP2                            -0.580547955   -0.428837608   -0.070969395   -0.080740952
+  RMP2-F12/3C(FIX)                -0.640532491   -0.483167278   -0.074773800   -0.082591412
+  RMP2-F12/3*C(FIX)               -0.639138641   -0.482436880   -0.074362134   -0.082339627
+  RMP2-F12/3*C(DX)                -0.641320203   -0.484354395   -0.074523338   -0.082442470
+  RMP2-F12/3*C(FIX,DX)            -0.648694215   -0.491103748   -0.074932172   -0.082658295
+ 
+ 
+  Reference energy                   -149.655485930967
+  CABS relaxation correction to RHF    -0.009373143195
+  New reference energy               -149.664859074162
+ 
+  RMP2-F12 singles (MO) energy         -0.013815335601
+  RMP2-F12 pair energy                 -0.640532490867
+  RMP2-F12 correlation energy          -0.654347826468
+ 
+ !RMP2-F12/3C(FIX) energy            -150.319206900630
+
+ Starting RMP2 calculation
+
+ ITER.      SQ.NORM     CORR.ENERGY   TOTAL ENERGY   ENERGY CHANGE        DEN1      VAR(S)    VAR(P)  DIIS     TIME
+   1      1.13142392    -0.59327288  -150.24875881    -0.59327288    -0.00097297  0.24D-04  0.37D-03  1  1    11.40
+   2      1.13255628    -0.59433386  -150.24981979    -0.00106098    -0.00000584  0.74D-07  0.28D-05  2  2    11.41
+   3      1.13262201    -0.59436823  -150.24985416    -0.00003437    -0.00000005  0.46D-09  0.23D-07  3  3    11.41
+   4      1.13262296    -0.59436755  -150.24985348     0.00000069    -0.00000000  0.61D-11  0.14D-09  4  4    11.42
+
+ Norm of t1 vector:      0.08844739      S-energy:    -0.01381534      T1 diagnostic:  0.00090577
+ Norm of t2 vector:      0.35327046      P-energy:    -0.58055220
+                                         Alpha-Beta:  -0.42884814
+                                         Alpha-Alpha: -0.07096635
+                                         Beta-Beta:   -0.08073772
+
+ Spin contamination <S**2-Sz**2-Sz>     0.00921910
+  Reference energy                   -149.664859074162
+  RHF-RMP2 correlation energy          -0.594367545092
+ !RHF-RMP2 energy                    -150.259226619254
+
+ Starting UCCSD calculation
+
+ ITER.      SQ.NORM     CORR.ENERGY   TOTAL ENERGY   ENERGY CHANGE        DEN1      VAR(S)    VAR(P)  DIIS     TIME
+   1      1.10535615    -0.55733120  -150.21281714    -0.55733120    -0.02361569  0.21D-02  0.38D-02  0  0    11.60
+   2      1.11623938    -0.57565651  -150.23114244    -0.01832530    -0.00152165  0.13D-03  0.42D-03  1  1    11.78
+   3      1.11575575    -0.57331807  -150.22880400     0.00233843    -0.00012083  0.14D-04  0.33D-04  2  2    11.96
+   4      1.11708727    -0.57436314  -150.22984907    -0.00104507    -0.00000699  0.81D-06  0.24D-05  3  3    12.14
+   5      1.11733010    -0.57442230  -150.22990823    -0.00005916    -0.00000054  0.45D-07  0.21D-06  4  4    12.32
+   6      1.11737551    -0.57442181  -150.22990774     0.00000049    -0.00000005  0.54D-08  0.17D-07  5  5    12.50
+   7      1.11738095    -0.57442396  -150.22990989    -0.00000215    -0.00000000  0.38D-09  0.16D-08  6  6    12.68
+   8      1.11738246    -0.57442467  -150.22991060    -0.00000071    -0.00000000  0.53D-10  0.12D-09  6  1    12.87
+
+ Norm of t1 vector:      0.08634629      S-energy:    -0.01192419      T1 diagnostic:  0.00708620
+                                                                       D1 diagnostic:  0.01489855
+ Norm of t2 vector:      0.33155208      P-energy:    -0.56250048
+                                         Alpha-Beta:  -0.42974875
+                                         Alpha-Alpha: -0.06470662
+                                         Beta-Beta:   -0.06804510
+
+ Doubles amplitudes (print threshold =  0.500E-01):
+
+         I         J         SYM. A    SYM. B    A         B      T(IJ, AB) [Beta-Beta]
+
+         5         4         6         7         1         1      0.09905426
+         5         4         7         6         1         1     -0.09905426
+ 
+         I         J         SYM. A    SYM. B    A         B      T(IJ, AB) [Alpha-Beta]
+
+         3         4         5         6         3         1     -0.05078983
+         3         5         5         7         3         1     -0.05078983
+
+ Spin contamination <S**2-Sz**2-Sz>     0.00389214
+
+ Memory could be reduced to 3.87 Mwords without degradation in triples
+ 
+
+  Correlated core orbitals:             1.1       1.5
+  Orbital energies:                   -20.7326  -20.7316
+ 
+  UCCSD core-core energy               -0.073628406683
+  UCCSD-F12a core-core energy          -0.082621926722
+ 
+  UCCSD core-valence energy            -0.036059574695
+  UCCSD-F12a core-valence energy       -0.038175406290
+ 
+  UCCSD valence correlation energy     -0.464736689688
+  UCCSD-F12a valence correlation en    -0.509190218936
+ 
+
+  Correlated core orbitals:             1.1       1.5
+  Orbital energies:                   -20.7326  -20.7316
+ 
+  UCCSD core-core energy               -0.073628406683
+  UCCSD-F12b core-core energy          -0.082143906104
+ 
+  UCCSD core-valence energy            -0.036059574695
+  UCCSD-F12b core-valence energy       -0.038084414811
+ 
+  UCCSD valence correlation energy     -0.464736689688
+  UCCSD-F12b valence correlation en    -0.502366596779
+ 
+
+ RESULTS
+ =======
+
+  Reference energy                   -149.655485930967
+  CABS relaxation correction to RHF    -0.009373143195
+  New reference energy               -149.664859074162
+ 
+  F12 corrections for ansatz 3C(FIX) added to UCCSD energy. Coupling mode: 15
+ 
+  UCCSD-F12a singles energy            -0.011924190451
+  UCCSD-F12a pair energy               -0.618063361497
+  UCCSD-F12a correlation energy        -0.629987551948
+  Triples (T) contribution             -0.021366117847
+  Total correlation energy             -0.651353669794
+ 
+  RHF-UCCSD-F12a energy              -150.294846626110
+  RHF-UCCSD[T]-F12a energy           -150.315990276099
+  RHF-UCCSD-T-F12a energy            -150.315744789273
+ !RHF-UCCSD(T)-F12a energy           -150.316212743956
+ 
+  F12 corrections for ansatz 3C(FIX) added to UCCSD energy. Coupling mode: 15
+ 
+  UCCSD-F12b singles energy            -0.011924190451
+  UCCSD-F12b pair energy               -0.610670727243
+  UCCSD-F12b correlation energy        -0.622594917694
+  Triples (T) contribution             -0.021366117847
+  Total correlation energy             -0.643961035540
+ 
+  RHF-UCCSD-F12b energy              -150.287453991855
+  RHF-UCCSD[T]-F12b energy           -150.308597641844
+  RHF-UCCSD-T-F12b energy            -150.308352155019
+ !RHF-UCCSD(T)-F12b energy           -150.308820109702
+
+ Program statistics:
+
+ Available memory in ccsd:               999999162
+ Min. memory needed in ccsd:                468874
+ Max. memory used in ccsd:                  647979
+ Max. memory used in cckext:                537881 ( 9 integral passes)
+ Max. memory used in cckint:                682957 ( 1 integral passes)
+
+
+
+ **********************************************************************************************************************************
+ DATASETS  * FILE   NREC   LENGTH (MB)   RECORD NAMES
+              1      19       33.09       500      610      700      900      950      970     1000      129      960     1100   
+                                          VAR    BASINP    GEOM    SYMINP    ZMAT    AOBASIS   BASIS     P2S    ABASIS      S 
+                                         1400     1410     1200     1210     1080     1600     1650     1300     1700   
+                                           T        V       H0       H01     AOSYM     SMH    MOLCAS    ERIS     OPER   
+
+              2       5        2.86       700     1000      520     2100     7360   
+                                         GEOM     BASIS   MCVARS     RHF    F12ABS    
+
+ PROGRAMS   *        TOTALUCCSD(T)-F  UCCSD(T)      RMP2       RHF       INT
+ CPU TIMES  *        20.78     15.07      3.69      0.06      0.13      1.66
+ REAL TIME  *        27.58 SEC
+ DISK USED  *       674.54 MB      
+ **********************************************************************************************************************************
+
+
+ PROGRAM * CCSD (Unrestricted open-shell coupled cluster)     Authors: C. Hampel, H.-J. Werner, 1991, M. Deegan, P.J. Knowles, 1992
+
+                           UCCSD-F12 implementation by G. Knizia and H.-J. Werner, 2008
+
+                   Density fitting integral evaluation by F.R. Manby, 2003,2007, G. Knizia, 2010
+
+
+ Convergence thresholds:  THRVAR = 1.00D-08  THRDEN = 1.00D-06
+
+ CCSD(T)     terms to be evaluated (factor= 1.000)
+
+
+ Number of closed-shell orbitals:   7 (   3   1   1   0   2   0   0   0 )
+ Number of active  orbitals:        2 (   0   0   0   0   0   1   1   0 )
+ Number of external orbitals:     109 (  22  13  13   6  23  13  13   6 )
+
+ Memory could be reduced to 3.72 Mwords without degradation in triples
+
+ Number of N-1 electron functions:              16
+ Number of N-2 electron functions:             120
+ Number of singly external CSFs:               304
+ Number of doubly external CSFs:            149600
+ Total number of CSFs:                      149904
+
+ Molecular orbitals read from record     2100.2  Type=RHF/CANONICAL (state 1.4)
+
+ Integral transformation finished. Total CPU:   0.09 sec, npass=  1  Memory used:   0.68 MW
+ 
+ Geminal basis:    OPTFULL  GEM_TYPE=SLATER  BETA=1.0  NGEM=6
+
+ Optimizing Gaussian exponents for each gem_beta
+
+ Geminal optimization for beta= 1.0000
+ Weight function:   m=0, omega= 1.4646
+
+ Augmented Hessian optimization of geminal fit. Trust ratio= 0.40000
+ Convergence reached after   2 iterations. Final gradient= 8.41D-16, Step= 4.29D-06, Delta= 1.28D-09
+ 
+ Alpha:                 0.19532     0.81920     2.85917     9.50073    35.69989   197.79328
+ Coeff:                 0.27070     0.30552     0.18297     0.10986     0.06810     0.04224
+ 
+ 
+ WFN_F12=DIAG,EG   DECOUPLE_EXPL=T   HYBRID=1    NOX=F   SEMIINT_F12=T   CORE_SINGLES=F
+ 
+ AO(A)-basis ORBITAL           loaded. Number of functions:     118
+ RI(R)-basis AUG-CC-PVQZ/JKFIT loaded. Number of functions:     284
+ DF-basis AUG-CC-PVQZ/JKFIT    loaded. Number of functions:     284
+
+ Screening thresholds:   THRAO=  1.00D-10  THRMO=  1.00D-09  THRPROD=  1.00D-09
+                         THRSW=  1.00D-05  THROV=  1.00D-12  THRAOF12=   1.00D-08
+
+ CPU time for one-electron matrices               3.46 sec
+ 
+ Construction of ABS:
+ Pseudo-inverse stability          1.94E-11
+ Smallest eigenvalue of S          9.75E-06  (threshold= 1.00E-08)
+ Ratio eigmin/eigmax               1.55E-06  (threshold= 1.00E-09)
+ Smallest eigenvalue of S kept     9.75E-06  (threshold= 9.75E-06, 0 functions deleted, 284 kept)
+ 
+ Construction of CABS:
+ Pseudo-inverse stability          5.67E-09
+ Smallest eigenvalue of S          1.36E-08  (threshold= 1.00E-08)
+ Ratio eigmin/eigmax               1.36E-08  (threshold= 1.00E-09)
+ Smallest eigenvalue of S kept     1.36E-08  (threshold= 1.36E-08, 0 functions deleted, 284 kept)
+ 
+ CPU time for basis constructions                 0.33 sec
+ Fock operators(MO) rebuilt from dump record.
+ CPU time for fock operators                      0.04 sec
+ 
+                                      TOTAL          ALPHA          BETA    
+  Singles Contributions MO        -0.013815336   -0.006664089   -0.007151246
+  Singles Contributions CABS      -0.009409125   -0.006017955   -0.003391170
+  Pure DF-RHF relaxation          -0.009373143
+ 
+ CPU time for singles                             0.08 sec
+ 
+ AO(A)-basis ORBITAL           loaded. Number of functions:     118
+ RI(R)-basis AUG-CC-PVQZ/JKFIT loaded. Number of functions:     284
+ DF-basis AUG-CC-PWCVQZ-MP     loaded. Number of functions:     444
+
+ Screening thresholds:   THRAO=  1.00D-10  THRMO=  1.00D-09  THRPROD=  1.00D-09
+                         THRSW=  1.00D-05  THROV=  1.00D-12  THRAOF12=   1.00D-08
+
+ CPU time for transformed integrals               7.61 sec
+ CPU time for F12 matrices                        0.07 sec
+ 
+ ITER.     SQ.NORM      CORR.ENERGY   TOTAL ENERGY  ENERGY CHANGE      VAR         CPU   MICRO    DIIS
+   1      1.13745436    -0.66737140  -150.33223047    -6.7674E-01   1.30E-01      0.01  5  5  5   0  0
+   2      1.13188314    -0.65948620  -150.32434528     7.8852E-03   3.28E-04      0.01  0  0  0   1  1
+   3      1.13261566    -0.66026224  -150.32512131    -7.7604E-04   1.87E-06      0.02  0  0  0   2  2
+   4      1.13262113    -0.66026581  -150.32512488    -3.5702E-06   1.18E-08      0.03  0  0  0   3  3
+   5      1.13262282    -0.66026583  -150.32512491    -2.4920E-08   2.21E-11      0.03  0  0  0   4  4
+ 
+ CPU time for iterative RMP2-F12                  0.03 sec
+ 
+ 
+ DF-RMP2-F12 doubles corrections:
+ - - - - - - - - - - - - - - - - 
+  Approx.                             TOTAL           A-B            A-A            B-B    
+  RMP2-F12/3*A(D)                 -0.065898362   -0.060136758   -0.003888415   -0.001873189
+  RMP2-F12/3*A(DX)                -0.065896299   -0.060135028   -0.003887261   -0.001874010
+  RMP2-F12/3*A(FIX,DX)            -0.068146260   -0.062266141   -0.003962777   -0.001917343
+ 
+ DF-RMP2-F12 doubles energies:
+ - - - - - - - - - - - - - - -
+  Approx.                             TOTAL           A-B            A-A            B-B    
+  RMP2                            -0.580552136   -0.428848054   -0.070966367   -0.080737716
+  RMP2-F12/3*A(D)                 -0.646450498   -0.488984811   -0.074854782   -0.082610905
+  RMP2-F12/3*A(DX)                -0.646448436   -0.488983082   -0.074853627   -0.082611726
+  RMP2-F12/3*A(FIX,DX)            -0.648698396   -0.491114194   -0.074929144   -0.082655058
+ 
+ 
+  Reference energy                   -149.655485930967
+  CABS relaxation correction to RHF    -0.009373143195
+  New reference energy               -149.664859074162
+ 
+  RMP2-F12 singles (MO) energy         -0.013815335601
+  RMP2-F12 pair energy                 -0.646450498263
+  RMP2-F12 correlation energy          -0.660265833864
+ 
+ !RMP2-F12/3*A(D) energy             -150.325124908026
+
+ Starting UCCSD calculation
+
+ ITER.      SQ.NORM     CORR.ENERGY   TOTAL ENERGY   ENERGY CHANGE        DEN1      VAR(S)    VAR(P)  DIIS     TIME
+   1      1.10519661    -0.55272211  -150.20820804    -0.55272211    -0.01957022  0.20D-02  0.38D-02  1  1    12.02
+   2      1.11455419    -0.56866370  -150.22414964    -0.01594160    -0.00088928  0.57D-04  0.24D-03  2  2    12.19
+   3      1.11626005    -0.56954832  -150.22503426    -0.00088462    -0.00006271  0.81D-05  0.19D-04  3  3    12.37
+   4      1.11713543    -0.57000752  -150.22549345    -0.00045919    -0.00000482  0.46D-06  0.16D-05  4  4    12.55
+   5      1.11730024    -0.57004681  -150.22553274    -0.00003929    -0.00000049  0.41D-07  0.19D-06  5  5    12.73
+   6      1.11734474    -0.57005151  -150.22553744    -0.00000470    -0.00000004  0.36D-08  0.13D-07  6  6    12.91
+   7      1.11734929    -0.57005297  -150.22553890    -0.00000146    -0.00000000  0.27D-09  0.12D-08  6  2    13.09
+   8      1.11735045    -0.57005314  -150.22553907    -0.00000017    -0.00000000  0.36D-10  0.74D-10  6  1    13.27
+
+ Norm of t1 vector:      0.08591739      S-energy:    -0.01192838      T1 diagnostic:  0.00691542
+                                                                       D1 diagnostic:  0.01459041
+ Norm of t2 vector:      0.33161521      P-energy:    -0.55812476
+                                         Alpha-Beta:  -0.42639962
+                                         Alpha-Alpha: -0.06407051
+                                         Beta-Beta:   -0.06765462
+
+ Doubles amplitudes (print threshold =  0.500E-01):
+
+         I         J         SYM. A    SYM. B    A         B      T(IJ, AB) [Beta-Beta]
+
+         5         4         6         7         1         1      0.09912647
+         5         4         7         6         1         1     -0.09912647
+ 
+         I         J         SYM. A    SYM. B    A         B      T(IJ, AB) [Alpha-Beta]
+
+         3         4         5         6         3         1     -0.05078874
+         3         5         5         7         3         1     -0.05078874
+
+ Spin contamination <S**2-Sz**2-Sz>     0.00386930
+
+ Memory could be reduced to 3.87 Mwords without degradation in triples
+ 
+
+  Correlated core orbitals:             1.1       1.5
+  Orbital energies:                   -20.7326  -20.7316
+ 
+  UCCSD core-core energy               -0.073393341988
+  UCCSD-F12a core-core energy          -0.082978742162
+ 
+  UCCSD core-valence energy            -0.034313656774
+  UCCSD-F12a core-valence energy       -0.039303518064
+ 
+  UCCSD valence correlation energy     -0.462346140625
+  UCCSD-F12a valence correlation en    -0.513669241091
+ 
+
+  Correlated core orbitals:             1.1       1.5
+  Orbital energies:                   -20.7326  -20.7316
+ 
+  UCCSD core-core energy               -0.073393341988
+  UCCSD-F12b core-core energy          -0.082582294587
+ 
+  UCCSD core-valence energy            -0.034313656774
+  UCCSD-F12b core-valence energy       -0.039241269786
+ 
+  UCCSD valence correlation energy     -0.462346140625
+  UCCSD-F12b valence correlation en    -0.506527897232
+ 
+
+ RESULTS
+ =======
+
+  Reference energy                   -149.655485930967
+  CABS relaxation correction to RHF    -0.009373143195
+  New reference energy               -149.664859074162
+ 
+  F12 corrections for ansatz 3*A(D) added to UCCSD energy. Coupling mode: 10
+ 
+  UCCSD-F12a singles energy            -0.011928383249
+  UCCSD-F12a pair energy               -0.624023118068
+  UCCSD-F12a correlation energy        -0.635951501317
+  Triples (T) contribution             -0.021355635606
+  Total correlation energy             -0.657307136922
+ 
+  RHF-UCCSD-F12a energy              -150.300810575478
+  RHF-UCCSD[T]-F12a energy           -150.321917504198
+  RHF-UCCSD-T-F12a energy            -150.321721470866
+ !RHF-UCCSD(T)-F12a energy           -150.322166211084
+ 
+  F12 corrections for ansatz 3*A(D) added to UCCSD energy. Coupling mode: 10
+ 
+  UCCSD-F12b singles energy            -0.011928383249
+  UCCSD-F12b pair energy               -0.616423078357
+  UCCSD-F12b correlation energy        -0.628351461606
+  Triples (T) contribution             -0.021355635606
+  Total correlation energy             -0.649707097212
+ 
+  RHF-UCCSD-F12b energy              -150.293210535768
+  RHF-UCCSD[T]-F12b energy           -150.314317464487
+  RHF-UCCSD-T-F12b energy            -150.314121431156
+ !RHF-UCCSD(T)-F12b energy           -150.314566171374
+
+ Program statistics:
+
+ Available memory in ccsd:               999999162
+ Min. memory needed in ccsd:                468874
+ Max. memory used in ccsd:                  647979
+ Max. memory used in cckext:                537881 ( 9 integral passes)
+ Max. memory used in cckint:                682957 ( 1 integral passes)
+
+
+
+ **********************************************************************************************************************************
+ DATASETS  * FILE   NREC   LENGTH (MB)   RECORD NAMES
+              1      19       33.09       500      610      700      900      950      970     1000      129      960     1100   
+                                          VAR    BASINP    GEOM    SYMINP    ZMAT    AOBASIS   BASIS     P2S    ABASIS      S 
+                                         1400     1410     1200     1210     1080     1600     1650     1300     1700   
+                                           T        V       H0       H01     AOSYM     SMH    MOLCAS    ERIS     OPER   
+
+              2       5        2.86       700     1000      520     2100     7360   
+                                         GEOM     BASIS   MCVARS     RHF    F12ABS    
+
+ PROGRAMS   *        TOTALUCCSD(T)-FUCCSD(T)-F  UCCSD(T)      RMP2       RHF       INT
+ CPU TIMES  *        36.43     15.64     15.07      3.69      0.06      0.13      1.66
+ REAL TIME  *        44.29 SEC
+ DISK USED  *       674.54 MB      
+ **********************************************************************************************************************************
+
+ UCCSD(T)-F12/aug-cc-pCVTZ energy=   -150.314566171374
+
+    UCCSD(T)-F12    UCCSD(T)-F12        UCCSD(T)        RMP2            RHF-SCF 
+   -150.31456617   -150.30882011   -150.25509538   -150.24985340   -149.65548593
+ **********************************************************************************************************************************
+ Molpro calculation terminated
+ Variable memory released

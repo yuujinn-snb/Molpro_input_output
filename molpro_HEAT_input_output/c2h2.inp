@@ -1,0 +1,22 @@
+***, c2h2
+gparam,ibank=1
+memory,1000,m
+geometry={
+c1;
+c2, c1, rcc;
+h1, c1, rch, c2, hhcc;
+h2, c2, rch, c1, hhcc, h1, hhcch;
+}
+
+rcc = 1.20410 ang
+rch = 1.06126 ang
+hhcc = 180.00 degree
+hhcch = 180.00 degree
+
+basis = aug-cc-pCVTZ
+hf
+{mp2;core}
+{ccsd(t);core}
+{ccsd(t)-f12,df_basis=cc-pCVQZ-F12/mp2fit,df_basis_exch=cc-pCVQZ-F12/JKFIT,ri_basis=cc-pCVQZ-F12/jkfit;core}
+{ccsd(t)-f12,ansatz=3*a(d),df_basis=cc-pCVQZ-F12/mp2fit,df_basis_exch=cc-pCVQZ-F12/JKFIT,ri_basis=cc-pCVQZ-F12/jkfit;core}
+---

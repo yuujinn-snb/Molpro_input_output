@@ -1,0 +1,12 @@
+***, n
+gparam,ibank=1
+memory,1000,m
+geometry={n1;n2,n1,r}
+r=        1.09809 ang
+basis = aug-cc-pCVTZ
+hf
+{mp2;core}
+{ccsd(t);core}
+{ccsd(t)-f12,df_basis=cc-pCVQZ-F12/mp2fit,df_basis_exch=cc-pCVQZ-F12/JKFIT,ri_basis=cc-pCVQZ-F12/jkfit;core}
+{ccsd(t)-f12,ansatz=3*a(d),df_basis=cc-pCVQZ-F12/mp2fit,df_basis_exch=cc-pCVQZ-F12/JKFIT,ri_basis=cc-pCVQZ-F12/jkfit;core}
+---

@@ -1,0 +1,16 @@
+***, ch3
+memory,1000,m
+geometry={
+c;
+h1,c,r;
+h2,c,r,h1,h;
+h3,c,r,h1,h,h2,180}
+r= 1.07511 ang
+h= 120.00 degree
+basis = aug-cc-pCVTZ
+{rhf; wf,spin=1}
+{rmp2;core}
+{uccsd(t);core}
+{uccsd(t)-f12,df_basis=cc-pCVQZ-F12/mp2fit,df_basis_exch=cc-pCVQZ-F12/JKFIT,ri_basis=cc-pCVQZ-F12/jkfit;core}
+{uccsd(t)-f12,ansatz=3*a(d),df_basis=cc-pCVQZ-F12/mp2fit,df_basis_exch=cc-pCVQZ-F12/JKFIT,ri_basis=cc-pCVQZ-F12/jkfit;core}
+---

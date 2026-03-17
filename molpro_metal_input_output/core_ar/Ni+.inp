@@ -1,0 +1,26 @@
+***, Ni+
+memory,1000,m
+geometry={Ni}
+basis=cc-pVTZ
+
+{rhf; wf,charge=10; print,orbitals}
+
+{mcscf
+ close,3,2,2,0,2,0,0,0
+ occ,5,2,2,1,2,1,1,0
+ wf,sym=1,spin=1,charge=1
+ state,2
+ ORBPRINT
+ canonical
+}
+
+{rhf
+ wf,charge=1,spin=1
+ start,2140.2
+ maxit,0
+ print,orbitals
+}
+
+{uccsd;     core 3,2,2,0,2,0,0,0}
+{uccsd(t); core 3,2,2,0,2,0,0,0}
+---

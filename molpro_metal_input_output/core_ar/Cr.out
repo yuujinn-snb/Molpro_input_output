@@ -1,0 +1,757 @@
+
+ Primary working directories    : /var/tmp/pbs.81476.titan1
+ Secondary working directories  : /var/tmp/pbs.81476.titan1
+ Wavefunction directory         : /home/masahito/wfu/
+ Main file repository           : /var/tmp/pbs.81476.titan1/
+
+ SHA1      : 2a61902bb8da2b22da9e50fa118b040149413476
+ NAME      : 2015.1.27
+ ARCHNAME  : linux/x86_64
+ FC        : /opt/intel/composer_xe_2015.1.133/bin/intel64/ifort
+ BLASLIB   : -Wl,-_start-group /opt/intel/mkl/lib/intel64/libmkl_intel_ilp64.a /opt/intel/mkl/lib/intel64/libmkl_intel_thread.a /opt/intel/mkl/lib/intel64/libmkl_core.a -Wl,-_end-group
+ id        : trg
+
+ Nodes     nprocs
+ titan15      1
+
+ Using customized tuning parameters: mindgm=1; mindgv=20; mindgc=4; mindgr=1; noblas=0; minvec=7
+ default implementation of scratch files=df  
+
+ ***,Cr
+ memory,1000,m
+ geometry={Cr}
+ 
+ basis=cc-pVTZ
+ 
+ {rhf; wf,charge=4; print,orbitals}
+ 
+ {mcscf
+  close,3,2,2,0,2,0,0,0
+  occ,6,2,2,1,2,1,1,0
+  wf,sym=1,spin=6,charge=0
+ 
+  ORBPRINT
+  canonical
+ }
+ 
+ {rhf
+  wf,sym=1,spin=6,charge=0
+  start,2140.2
+                                                                                 !maxit,0
+  print,orbitals
+ }
+ {uccsd;core 3,2,2,0,2,0,0,0}
+ {uccsd(t);core 3,2,2,0,2,0,0,0}
+
+ Variables initialized (889), CPU time= 0.01 sec
+ Commands  initialized (702), CPU time= 0.01 sec, 572 directives.
+ Default parameters read. Elapsed time= 0.07 sec
+
+ Checking input...
+ Passed
+1
+
+
+                                         ***  PROGRAM SYSTEM MOLPRO  ***
+                                       Copyright, TTI GmbH Stuttgart, 2015
+                                    Version 2015.1 linked Nov 22 2017 10:14:24
+
+
+ **********************************************************************************************************************************
+ LABEL *   Cr                                                                            
+  64 bit serial version                                                                  DATE: 20-Jan-26          TIME: 16:19:20  
+ **********************************************************************************************************************************
+
+ SHA1:             2a61902bb8da2b22da9e50fa118b040149413476
+ **********************************************************************************************************************************
+
+ Variable memory set to 1000000000 words,  buffer space   230000 words
+
+ SETTING BASIS          =    CC-PVTZ
+
+
+ Recomputing integrals since basis changed
+
+
+ Using spherical harmonics
+
+ Library entry CR     S cc-pVTZ              selected for orbital group  1
+ Library entry CR     P cc-pVTZ              selected for orbital group  1
+ Library entry CR     D cc-pVTZ              selected for orbital group  1
+ Library entry CR     F cc-pVTZ              selected for orbital group  1
+ Library entry CR     G cc-pVTZ              selected for orbital group  1
+
+
+ PROGRAM * SEWARD (Integral evaluation for generally contracted gaussian basis sets)     Author: Roland Lindh, 1990
+
+ Geometry written to block  1 of record 700
+
+ Orientation using atomic masses  
+ Molecule type: Atom
+ Symmetry elements: X,Y,Z
+ Rotational constants:       0.0000000      0.0000000      0.0000000 GHz  (calculated with average atomic masses)
+
+ Point group  D2h 
+
+
+
+ ATOMIC COORDINATES
+
+ NR  ATOM    CHARGE       X              Y              Z
+
+   1  CR     24.00    0.000000000    0.000000000    0.000000000
+
+ NUCLEAR CHARGE:                   24
+ NUMBER OF PRIMITIVE AOS:         151
+ NUMBER OF SYMMETRY AOS:          131
+ NUMBER OF CONTRACTIONS:           68   (  18Ag  +  10B3u +  10B2u +   6B1g +  10B1u +   6B2g +   6B3g +   2Au  )
+ NUMBER OF CORE ORBITALS:           9   (   3Ag  +   2B3u +   2B2u +   0B1g +   2B1u +   0B2g +   0B3g +   0Au  )
+ NUMBER OF VALENCE ORBITALS:        6   (   3Ag  +   0B3u +   0B2u +   1B1g +   0B1u +   1B2g +   1B3g +   0Au  )
+
+
+ NUCLEAR REPULSION ENERGY    0.00000000
+
+ EXTRA SYMMETRY OF AOS IN SYMMETRY 1:   1 1 1 1 1 1 1 2 3 2   3 2 3 2 3 4 5 6
+ EXTRA SYMMETRY OF AOS IN SYMMETRY 2:   1 1 1 1 1 1 2 3 2 3
+ EXTRA SYMMETRY OF AOS IN SYMMETRY 3:   1 1 1 1 1 1 2 3 2 3
+ EXTRA SYMMETRY OF AOS IN SYMMETRY 4:   1 1 1 1 2 3
+ EXTRA SYMMETRY OF AOS IN SYMMETRY 5:   1 1 1 1 1 1 2 3 2 3
+ EXTRA SYMMETRY OF AOS IN SYMMETRY 6:   1 1 1 1 2 3
+ EXTRA SYMMETRY OF AOS IN SYMMETRY 7:   1 1 1 1 2 3
+
+ Eigenvalues of metric
+
+         1 0.617E-04 0.520E-01 0.520E-01 0.977E+00 0.100E+01 0.100E+01 0.100E+01 0.100E+01
+         2 0.135E-03 0.169E+00 0.661E+00 0.661E+00 0.100E+01 0.100E+01 0.109E+01 0.134E+01
+         3 0.135E-03 0.169E+00 0.661E+00 0.661E+00 0.100E+01 0.100E+01 0.109E+01 0.134E+01
+         4 0.520E-01 0.100E+01 0.100E+01 0.100E+01 0.101E+01 0.194E+01
+         5 0.135E-03 0.169E+00 0.661E+00 0.661E+00 0.100E+01 0.100E+01 0.109E+01 0.134E+01
+         6 0.520E-01 0.100E+01 0.100E+01 0.100E+01 0.101E+01 0.194E+01
+         7 0.520E-01 0.100E+01 0.100E+01 0.100E+01 0.101E+01 0.194E+01
+         8 0.661E+00 0.134E+01
+
+
+ Contracted 2-electron integrals neglected if value below      1.0D-11
+ AO integral compression algorithm  1   Integral accuracy      1.0D-11
+
+     2.621 MB (compressed) written to integral file ( 46.2%)
+
+
+ NUMBER OF SORTED TWO-ELECTRON INTEGRALS:     376143.     BUFFER LENGTH:  32768
+ NUMBER OF SEGMENTS:   1  SEGMENT LENGTH:     376143      RECORD LENGTH: 524288
+
+ Memory used in sort:       0.93 MW
+
+ SORT1 READ      645214. AND WROTE      284450. INTEGRALS IN      1 RECORDS. CPU TIME:     0.02 SEC, REAL TIME:     0.02 SEC
+ SORT2 READ      284450. AND WROTE      376143. INTEGRALS IN     10 RECORDS. CPU TIME:     0.03 SEC, REAL TIME:     0.04 SEC
+
+ FILE SIZES:   FILE 1:    22.6 MBYTE,  FILE 4:     4.2 MBYTE,   TOTAL:     26.9 MBYTE
+
+ OPERATOR DM      FOR CENTER  0  COORDINATES:    0.000000    0.000000    0.000000
+
+
+ **********************************************************************************************************************************
+ DATASETS  * FILE   NREC   LENGTH (MB)   RECORD NAMES
+              1      19       21.34       500      610      700      900      950      970     1000      129      960     1100   
+                                          VAR    BASINP    GEOM    SYMINP    ZMAT    AOBASIS   BASIS     P2S    ABASIS      S 
+                                         1400     1410     1200     1210     1080     1600     1650     1300     1700   
+                                           T        V       H0       H01     AOSYM     SMH    MOLCAS    ERIS     OPER   
+
+ PROGRAMS   *        TOTAL       INT
+ CPU TIMES  *         1.15      1.03
+ REAL TIME  *         1.69 SEC
+ DISK USED  *        27.14 MB      
+ **********************************************************************************************************************************
+
+
+ PROGRAM * RHF-SCF (CLOSED SHELL)       Authors: W. Meyer, H.-J. Werner
+
+
+ NUMBER OF ELECTRONS:      10+   10-
+ CONVERGENCE THRESHOLDS:    1.00E-05 (Density)    1.00E-07 (Energy)
+ MAX. NUMBER OF ITERATIONS:       60
+ INTERPOLATION TYPE:            DIIS
+ INTERPOLATION STEPS:              2 (START)      1 (STEP)
+ LEVEL SHIFTS:                  0.00 (CLOSED)  0.00 (OPEN) 
+
+
+
+ Orbital guess generated from atomic densities. Full valence occupancy:    6   2   2   1   2   1   1   0
+
+
+ Molecular orbital dump at record        2100.2
+
+ Initial occupancy:   4   2   2   0   2   0   0   0
+
+ ITERATION    DDIFF          GRAD             ENERGY        2-EL.EN.            DIPOLE MOMENTS         DIIS   ORB.
+    1      0.000D+00      0.000D+00     -1036.81368151    635.438024    0.00000    0.00000    0.00000    0    start
+    2      0.000D+00      0.110D+00     -1039.32763674    712.641153    0.00000    0.00000    0.00000    1    diag
+    3      0.181D+01      0.822D-01     -1039.54976524    700.748060    0.00000    0.00000    0.00000    2    diag
+    4      0.137D+01      0.254D-01     -1039.57460554    695.903813    0.00000    0.00000    0.00000    3    diag
+    5      0.268D+00      0.250D-02     -1039.57486391    695.474065    0.00000    0.00000    0.00000    4    diag
+    6      0.173D-01      0.282D-03     -1039.57486705    695.430840    0.00000    0.00000    0.00000    5    diag
+    7      0.251D-02      0.301D-04     -1039.57486708    695.426379    0.00000    0.00000    0.00000    6    diag
+    8      0.366D-03      0.131D-05     -1039.57486708    695.426206    0.00000    0.00000    0.00000    7    diag
+    9      0.142D-04      0.781D-07     -1039.57486708    695.426195    0.00000    0.00000    0.00000    8    diag
+   10      0.671D-06      0.272D-08     -1039.57486708    695.426195    0.00000    0.00000    0.00000    0    orth
+
+ Final occupancy:   3   2   2   0   2   0   1   0
+
+ !RHF STATE 1.1 Energy              -1039.574867083590
+ Nuclear energy                         0.00000000
+ One-electron energy                -1387.28796443
+ Two-electron energy                  347.71309735
+ Virial quotient                       -0.99993619
+ !RHF STATE 1.1 Dipole moment           0.00000000     0.00000000     0.00000000
+ Dipole moment /Debye                   0.00000000     0.00000000     0.00000000
+
+ ELECTRON ORBITALS
+ =================
+
+
+   Orb  Occ    Energy  Couls-En    Coefficients
+
+                                   1 1s      1 1s      1 1s      1 1s      1 1s      1 1s      1 1s      1 3d0     1 3d2+    1 3d0  
+                                   1 3d2+    1 3d0     1 3d2+    1 3d0     1 3d2+    1 5g0     1 5g4+    1 5g2+ 
+
+   1.1   2  -222.7563 -510.6138  0.976608 -0.215107  0.000100  0.002117  0.000627  0.000276 -0.002315 -0.000002  0.000003 -0.000002
+                                 0.000003 -0.000004  0.000006  0.000004 -0.000007 -0.000000 -0.000000 -0.000000
+
+   2.1   2   -28.6555  -98.9085  0.215178  0.976451  0.002343 -0.002271 -0.000638 -0.000238  0.002274 -0.000522  0.000904 -0.000269
+                                 0.000465 -0.000823  0.001425  0.000803 -0.001391 -0.000157 -0.000000 -0.000175
+
+   3.1   2    -5.5457  -32.7511 -0.002455 -0.009062  0.967741 -0.144593 -0.005443 -0.036395  0.126637 -0.006918  0.011982  0.004900
+                                -0.008487  0.000288 -0.000499 -0.002027  0.003511 -0.001212  0.000060 -0.001434
+
+                                   1 2px     1 2px     1 2px     1 2px     1 2px     1 2px     1 4f1+    1 4f3+    1 4f1+    1 4f3+ 
+
+
+   1.2   2   -24.6035  -94.1860  0.999992  0.003791 -0.000071  0.000123  0.000150  0.000074 -0.000249  0.000322  0.000063 -0.000082
+
+   2.2   2    -4.2778  -29.9941 -0.004720  0.994434 -0.827276  0.618895 -0.073912  0.199705 -0.005283  0.006820 -0.001756  0.002266
+
+                                   1 2py     1 2py     1 2py     1 2py     1 2py     1 2py     1 4f1-    1 4f3-    1 4f1-    1 4f3- 
+
+
+   1.3   2   -24.5655  -94.1418  0.999998  0.004607  0.007746 -0.006158  0.000342 -0.001928  0.001074  0.000324  0.000044 -0.000081
+
+   2.3   2    -4.2502  -29.9213 -0.005444  0.994911 -0.769996  0.575457 -0.068409  0.186193  0.007958  0.006798  0.005686  0.002313
+
+                                   1 2pz     1 2pz     1 2pz     1 2pz     1 2pz     1 2pz     1 4f0     1 4f2+    1 4f0     1 4f2+ 
+
+
+   1.5   2   -24.5655  -94.1418  0.999998  0.004607  0.007746 -0.006158  0.000342 -0.001928 -0.000914 -0.000650  0.000037 -0.000084
+
+   2.5   2    -4.2502  -29.9213 -0.005444  0.994911 -0.769996  0.575457 -0.068409  0.186193 -0.010248 -0.002128 -0.005311 -0.003079
+
+                                   1 3d1-    1 3d1-    1 3d1-    1 3d1-    1 5g1-    1 5g3- 
+
+   1.7   2    -2.4607  -24.9953  0.949062 -0.282511 -0.021364  0.063691 -0.001444  0.003821
+
+ HOMO      1.7    -2.460746 =     -66.9603eV
+ LUMO      4.1    -1.733317 =     -47.1659eV
+ LUMO-HOMO         0.727430 =      19.7944eV
+
+
+ **********************************************************************************************************************************
+ DATASETS  * FILE   NREC   LENGTH (MB)   RECORD NAMES
+              1      19       21.34       500      610      700      900      950      970     1000      129      960     1100   
+                                          VAR    BASINP    GEOM    SYMINP    ZMAT    AOBASIS   BASIS     P2S    ABASIS      S 
+                                         1400     1410     1200     1210     1080     1600     1650     1300     1700   
+                                           T        V       H0       H01     AOSYM     SMH    MOLCAS    ERIS     OPER   
+
+              2       4        2.77       700     1000      520     2100   
+                                         GEOM     BASIS   MCVARS     RHF  
+
+ PROGRAMS   *        TOTAL       RHF       INT
+ CPU TIMES  *         1.17      0.03      1.03
+ REAL TIME  *         1.74 SEC
+ DISK USED  *        27.14 MB      
+ **********************************************************************************************************************************
+
+
+ PROGRAM * MULTI (Direct Multiconfiguration SCF)       Authors: P.J. Knowles, H.-J. Werner (1984)     S.T. Elbert (1988)
+
+
+ Number of closed-shell orbitals:   9 (   3   2   2   0   2   0   0   0 )
+ Number of active  orbitals:        6 (   3   0   0   1   0   1   1   0 )
+ Number of external orbitals:      53 (  12   8   8   5   8   5   5   2 )
+
+ State symmetry 1
+
+ Number of electrons:     6    Spin symmetry=Septet    Space symmetry=1
+ Number of states:        1
+ Number of CSFs:          1   (1 determinants, 1 intermediate states)
+
+ Molecular orbitals read from record     2100.2  Type=RHF/CANONICAL (state 1.1)
+ *** IN SYMMETRY 1 ORBITAL  1 SYMMETRY CONTAMINATION OF 0.262D-04 HAS BEEN REMOVED
+ *** IN SYMMETRY 1 ORBITAL  2 SYMMETRY CONTAMINATION OF 0.575D-02 HAS BEEN REMOVED
+ *** IN SYMMETRY 1 ORBITAL  3 SYMMETRY CONTAMINATION OF 0.310D-01 HAS BEEN REMOVED
+ *** IN SYMMETRY 1 ORBITAL  4 SYMMETRY CONTAMINATION OF 0.381D+00 HAS BEEN REMOVED
+ *** IN SYMMETRY 1 ORBITAL  5 SYMMETRY CONTAMINATION OF 0.369D+00 HAS BEEN REMOVED
+ *** IN SYMMETRY 1 ORBITAL  6 SYMMETRY CONTAMINATION OF 0.398D-01 HAS BEEN REMOVED
+
+ EXTRA SYMMETRY OF MOS IN SYMMETRY 1:   1 1 1 3 2 1 3 2 1 3   2 1 3 2 5 4 6 1
+ *** IN SYMMETRY 2 ORBITAL  1 SYMMETRY CONTAMINATION OF 0.713D-03 HAS BEEN REMOVED
+ *** IN SYMMETRY 2 ORBITAL  2 SYMMETRY CONTAMINATION OF 0.590D-02 HAS BEEN REMOVED
+ EXTRA SYMMETRY OF MOS IN SYMMETRY 2:   1 1 1 1 1 3 2 1 3 2
+ *** IN SYMMETRY 3 ORBITAL  1 SYMMETRY CONTAMINATION OF 0.149D-02 HAS BEEN REMOVED
+ *** IN SYMMETRY 3 ORBITAL  2 SYMMETRY CONTAMINATION OF 0.867D-02 HAS BEEN REMOVED
+ EXTRA SYMMETRY OF MOS IN SYMMETRY 3:   1 1 1 1 1 3 2 1 3 2
+ *** IN SYMMETRY 4 ORBITAL  1 SYMMETRY CONTAMINATION OF 0.675D-02 HAS BEEN REMOVED
+ EXTRA SYMMETRY OF MOS IN SYMMETRY 4:   1 1 1 1 3 2
+ *** IN SYMMETRY 5 ORBITAL  1 SYMMETRY CONTAMINATION OF 0.165D-02 HAS BEEN REMOVED
+ *** IN SYMMETRY 5 ORBITAL  2 SYMMETRY CONTAMINATION OF 0.792D-02 HAS BEEN REMOVED
+ EXTRA SYMMETRY OF MOS IN SYMMETRY 5:   1 1 1 1 1 3 2 1 3 2
+ *** IN SYMMETRY 6 ORBITAL  1 SYMMETRY CONTAMINATION OF 0.770D-02 HAS BEEN REMOVED
+ EXTRA SYMMETRY OF MOS IN SYMMETRY 6:   1 1 1 1 2 3
+ *** IN SYMMETRY 7 ORBITAL  1 SYMMETRY CONTAMINATION OF 0.398D-02 HAS BEEN REMOVED
+ EXTRA SYMMETRY OF MOS IN SYMMETRY 7:   1 1 1 1 3 2
+
+ Wavefunction dump at record             2140.2
+
+ Convergence thresholds  0.10E-01 (gradient)  0.10E-05 (energy)  0.10E-02 (step length)
+
+ Number of orbital rotations:      144   (     9 Core/Active     84 Core/Virtual   0 Active/Active     51 Active/Virtual)
+ Total number of variables:        145
+
+
+ ITER. MIC  NCI  NEG     ENERGY(VAR)     ENERGY(PROJ)   ENERGY CHANGE     GRAD(0)  GRAD(ORB)   GRAD(CI)     STEP       TIME
+
+   1   30    7    0   -1042.64366042   -1043.28354715   -0.63988672    1.90665439 0.00000013 0.00000000  0.55D+00      0.03
+   2   21    8    0   -1043.33661470   -1043.35509841   -0.01848371    0.23229926 0.00000000 0.00000000  0.16D+00      0.05
+   3   21    8    0   -1043.35563821   -1043.35568196   -0.00004375    0.00877646 0.00000000 0.00000000  0.83D-02      0.07
+   4   21    5    0   -1043.35568203   -1043.35568203   -0.00000000    0.00002140 0.00000000 0.00000000  0.22D-04      0.10
+
+ ** WVFN ****  CONVERGENCE REACHED, FINAL GRADIENT:  0.16D-09
+
+
+ First order charge density matrix for state 1.1 saved on record  2140.2 (density set 1)
+
+ Results for state 1.1
+ =====================
+
+ !MCSCF STATE 1.1 Energy            -1043.355682034293
+ Nuclear energy                         0.00000000
+ Kinetic energy                      1043.31000635
+ One electron energy                -1439.70592537
+ Two electron energy                  396.35024333
+ Virial ratio                           2.00004378
+
+ !MCSCF STATE 1.1 Dipole moment         0.00000000     0.00000000     0.00000000
+ Dipole moment /Debye                   0.00000000     0.00000000     0.00000000
+
+
+ PSEUDO CANONICAL ORBITALS
+ =========================
+
+   Orb     Occ        Energy       Coefficients
+
+                                   1 1s      1 1s      1 1s      1 1s      1 1s      1 1s      1 1s      1 3d0     1 3d2+    1 3d0  
+                                   1 3d2+    1 3d0     1 3d2+    1 3d0     1 3d2+    1 5g0     1 5g4+    1 5g2+ 
+
+   1.1  2.00000  -220.388106     0.976546 -0.215297 -0.000508 -0.000264 -0.000079 -0.000034  0.000290  0.000000  0.000000  0.000000
+                                 0.000000  0.000000  0.000000  0.000000  0.000000  0.000000  0.000000  0.000000
+
+   2.1  2.00000   -26.210174     0.215314  0.976628  0.003947  0.001566  0.000463  0.000212 -0.001718  0.000000  0.000000  0.000000
+                                 0.000000  0.000000  0.000000  0.000000  0.000000  0.000000  0.000000  0.000000
+
+   3.1  2.00000    -3.285249    -0.000459 -0.003877  0.998259 -0.006575 -0.005781  0.001776  0.007040  0.000000  0.000000  0.000000
+                                 0.000000  0.000000  0.000000  0.000000  0.000000  0.000000  0.000000  0.000000
+
+   4.1  1.00000    -0.078584    -0.000979 -0.002622 -0.012894  0.948149  0.026898  0.003725  0.054276  0.000000  0.000000  0.000000
+                                 0.000000  0.000000  0.000000  0.000000  0.000000  0.000000  0.000000  0.000000
+
+   5.1  1.00000     0.045641     0.000000  0.000000  0.000000  0.000000  0.000000  0.000000  0.000000  0.999737  0.000000  0.047086
+                                 0.000000  0.009381  0.000000 -0.000606  0.000000  0.000000  0.000000  0.000000
+
+   6.1  1.00000     0.045641     0.000000  0.000000  0.000000  0.000000  0.000000  0.000000  0.000000  0.000000  0.999737  0.000000
+                                 0.047086  0.000000  0.009381  0.000000 -0.000606  0.000000  0.000000  0.000000
+
+                                   1 2px     1 2px     1 2px     1 2px     1 2px     1 2px     1 4f1+    1 4f3+    1 4f1+    1 4f3+ 
+
+
+   1.2  2.00000   -22.140450     0.999987  0.005451  0.001846 -0.001453  0.000078 -0.000465  0.000000  0.000000  0.000000  0.000000
+
+   2.2  2.00000    -2.051007    -0.005386  1.000096  0.052417 -0.036695  0.007030 -0.012306  0.000000  0.000000  0.000000  0.000000
+
+                                   1 2py     1 2py     1 2py     1 2py     1 2py     1 2py     1 4f1-    1 4f3-    1 4f1-    1 4f3- 
+
+
+   1.3  2.00000   -22.140450     0.999987  0.005451  0.001846 -0.001453  0.000078 -0.000465  0.000000  0.000000  0.000000  0.000000
+
+   2.3  2.00000    -2.051007    -0.005386  1.000096  0.052417 -0.036695  0.007030 -0.012306  0.000000  0.000000  0.000000  0.000000
+
+                                   1 3d2-    1 3d2-    1 3d2-    1 3d2-    1 5g2-    1 5g4- 
+
+   1.4  1.00000     0.045641     0.999737  0.047086  0.009381 -0.000606  0.000000  0.000000
+
+                                   1 2pz     1 2pz     1 2pz     1 2pz     1 2pz     1 2pz     1 4f0     1 4f2+    1 4f0     1 4f2+ 
+
+
+   1.5  2.00000   -22.140450     0.999987  0.005451  0.001846 -0.001453  0.000078 -0.000465  0.000000  0.000000  0.000000  0.000000
+
+   2.5  2.00000    -2.051007    -0.005386  1.000096  0.052417 -0.036695  0.007030 -0.012306  0.000000  0.000000  0.000000  0.000000
+
+                                   1 3d1+    1 3d1+    1 3d1+    1 3d1+    1 5g1+    1 5g3+ 
+
+   1.6  1.00000     0.045641     0.999737  0.047086  0.009381 -0.000606  0.000000  0.000000
+
+                                   1 3d1-    1 3d1-    1 3d1-    1 3d1-    1 5g1-    1 5g3- 
+
+   1.7  1.00000     0.045641     0.999737  0.047086  0.009381 -0.000606  0.000000  0.000000
+ 
+
+ EXTRA SYMMETRY OF MOS IN SYMMETRY 1:   1 1 1 1 2 3 1 3 2 3   2 1 3 2 6 5 4 1
+ EXTRA SYMMETRY OF MOS IN SYMMETRY 2:   1 1 1 1 1 2 3 1 2 3
+ EXTRA SYMMETRY OF MOS IN SYMMETRY 3:   1 1 1 1 1 2 3 1 2 3
+ EXTRA SYMMETRY OF MOS IN SYMMETRY 4:   1 1 1 1 2 3
+ EXTRA SYMMETRY OF MOS IN SYMMETRY 5:   1 1 1 1 1 2 3 1 2 3
+ EXTRA SYMMETRY OF MOS IN SYMMETRY 7:   1 1 1 1 2 3
+
+ Canonical orbital dump at molpro section  2140.2    (Orbital set 2)
+
+
+
+ **********************************************************************************************************************************
+ DATASETS  * FILE   NREC   LENGTH (MB)   RECORD NAMES
+              1      20       22.26       500      610      700      900      950      970     1000      129      960     1100   
+                                          VAR    BASINP    GEOM    SYMINP    ZMAT    AOBASIS   BASIS     P2S    ABASIS      S 
+                                         1400     1410     1200     1210     1080     1600     1650     1300     1700     1380   
+                                           T        V       H0       H01     AOSYM     SMH    MOLCAS    ERIS     OPER     JKOP   
+
+              2       5        5.29       700     1000      520     2100     2140   
+                                         GEOM     BASIS   MCVARS     RHF     MCSCF   
+
+ PROGRAMS   *        TOTAL     MCSCF       RHF       INT
+ CPU TIMES  *         1.30      0.12      0.03      1.03
+ REAL TIME  *         1.94 SEC
+ DISK USED  *        34.45 MB      
+ **********************************************************************************************************************************
+
+
+ PROGRAM * RHF-SCF (OPEN SHELL)       Authors: W. Meyer, H.-J. Werner
+
+
+ NUMBER OF ELECTRONS:      15+    9-    SPACE SYMMETRY=1    SPIN SYMMETRY: Septet  
+ CONVERGENCE THRESHOLDS:    1.00E-05 (Density)    1.00E-07 (Energy)
+ MAX. NUMBER OF ITERATIONS:       60
+ INTERPOLATION TYPE:            DIIS
+ INTERPOLATION STEPS:              2 (START)      1 (STEP)
+ LEVEL SHIFTS:                 -0.60 (CLOSED) -0.30 (OPEN) 
+
+
+
+ Molecular orbitals read from record     2140.2  Type=MCSCF/CANONICAL (state 1.1)
+
+ Molecular orbital dump at record        2101.2
+
+ ITERATION    DDIFF          GRAD             ENERGY        2-EL.EN.            DIPOLE MOMENTS         DIIS   ORB.
+    1      0.000D+00      0.000D+00     -1043.35568203    792.700487    0.00000    0.00000    0.00000    0    start
+    2      0.000D+00      0.408D-09     -1043.35568203    792.700487    0.00000    0.00000    0.00000    0    orth
+
+ Final alpha occupancy:   6   2   2   1   2   1   1   0
+ Final beta  occupancy:   3   2   2   0   2   0   0   0
+
+ !RHF STATE 1.1 Energy              -1043.355682034293
+ Nuclear energy                         0.00000000
+ One-electron energy                -1439.70592537
+ Two-electron energy                  396.35024333
+ Virial quotient                       -1.00004378
+ !RHF STATE 1.1 Dipole moment           0.00000000     0.00000000     0.00000000
+ Dipole moment /Debye                   0.00000000     0.00000000     0.00000000
+
+ ELECTRON ORBITALS
+ =================
+
+
+   Orb  Occ    Energy  Couls-En    Coefficients
+
+                                   1 1s      1 1s      1 1s      1 1s      1 1s      1 1s      1 1s      1 3d0     1 3d2+    1 3d0  
+                                   1 3d2+    1 3d0     1 3d2+    1 3d0     1 3d2+    1 5g0     1 5g4+    1 5g2+ 
+
+   1.1   2  -220.3881 -508.2462  0.976546 -0.215297 -0.000508 -0.000264 -0.000079 -0.000034  0.000290 -0.000000  0.000000  0.000000
+                                 0.000000  0.000000  0.000000  0.000000 -0.000000  0.000000 -0.000000 -0.000000
+
+   2.1   2   -26.2102  -96.4581  0.215314  0.976628  0.003947  0.001566  0.000463  0.000212 -0.001718  0.000000  0.000000  0.000000
+                                 0.000000  0.000000  0.000000 -0.000000 -0.000000  0.000000  0.000000 -0.000000
+
+   3.1   2    -3.2852  -29.9695 -0.000459 -0.003877  0.998259 -0.006575 -0.005781  0.001776  0.007040  0.000000  0.000000  0.000000
+                                -0.000000  0.000000  0.000000 -0.000000  0.000000  0.000000  0.000000 -0.000000
+
+   4.1   +    -0.3735  -19.5528 -0.000000 -0.000000 -0.000000 -0.000000 -0.000000 -0.000000  0.000000 -0.061244  0.997859 -0.002884
+                                 0.046997 -0.000575  0.009363  0.000037 -0.000605  0.000000  0.000000 -0.000000
+
+   5.1   +    -0.3735  -19.5528  0.000000  0.000000  0.000000  0.000000  0.000000  0.000000 -0.000000  0.997859  0.061244  0.046997
+                                 0.002884  0.009363  0.000575 -0.000605 -0.000037 -0.000000 -0.000000 -0.000000
+
+   6.1   +    -0.2221   -7.9042 -0.000979 -0.002622 -0.012894  0.948149  0.026898  0.003725  0.054276 -0.000000 -0.000000  0.000000
+                                 0.000000  0.000000 -0.000000 -0.000000 -0.000000  0.000000  0.000000  0.000000
+
+                                   1 2px     1 2px     1 2px     1 2px     1 2px     1 2px     1 4f1+    1 4f3+    1 4f1+    1 4f3+ 
+
+
+   1.2   2   -22.1405  -91.7077  0.999987  0.005451  0.001846 -0.001453  0.000078 -0.000465  0.000000 -0.000000 -0.000000 -0.000000
+
+   2.2   2    -2.0510  -26.9081 -0.005386  1.000096  0.052417 -0.036695  0.007030 -0.012306 -0.000000  0.000000  0.000000 -0.000000
+
+                                   1 2py     1 2py     1 2py     1 2py     1 2py     1 2py     1 4f1-    1 4f3-    1 4f1-    1 4f3- 
+
+
+   1.3   2   -22.1405  -91.7077  0.999987  0.005451  0.001846 -0.001453  0.000078 -0.000465  0.000000  0.000000 -0.000000  0.000000
+
+   2.3   2    -2.0510  -26.9081 -0.005386  1.000096  0.052417 -0.036695  0.007030 -0.012306 -0.000000 -0.000000  0.000000  0.000000
+
+                                   1 3d2-    1 3d2-    1 3d2-    1 3d2-    1 5g2-    1 5g4- 
+
+   1.4   +    -0.3735  -19.5528  0.999737  0.047086  0.009381 -0.000606 -0.000000  0.000000
+
+                                   1 2pz     1 2pz     1 2pz     1 2pz     1 2pz     1 2pz     1 4f0     1 4f2+    1 4f0     1 4f2+ 
+
+
+   1.5   2   -22.1405  -91.7077  0.999987  0.005451  0.001846 -0.001453  0.000078 -0.000465 -0.000000 -0.000000  0.000000  0.000000
+
+   2.5   2    -2.0510  -26.9081 -0.005386  1.000096  0.052417 -0.036695  0.007030 -0.012306 -0.000000 -0.000000 -0.000000  0.000000
+
+                                   1 3d1+    1 3d1+    1 3d1+    1 3d1+    1 5g1+    1 5g3+ 
+
+   1.6   +    -0.3735  -19.5528  0.999737  0.047086  0.009381 -0.000606  0.000000 -0.000000
+
+                                   1 3d1-    1 3d1-    1 3d1-    1 3d1-    1 5g1-    1 5g3- 
+
+   1.7   +    -0.3735  -19.5528  0.999737  0.047086  0.009381 -0.000606  0.000000  0.000000
+
+ HOMO      6.1    -0.222089 =      -6.0434eV
+ LUMO      3.5     0.033392 =       0.9087eV
+ LUMO-HOMO         0.255482 =       6.9520eV
+
+
+ **********************************************************************************************************************************
+ DATASETS  * FILE   NREC   LENGTH (MB)   RECORD NAMES
+              1      20       22.26       500      610      700      900      950      970     1000      129      960     1100   
+                                          VAR    BASINP    GEOM    SYMINP    ZMAT    AOBASIS   BASIS     P2S    ABASIS      S 
+                                         1400     1410     1200     1210     1080     1600     1650     1300     1700     1380   
+                                           T        V       H0       H01     AOSYM     SMH    MOLCAS    ERIS     OPER     JKOP   
+
+              2       6        7.81       700     1000      520     2100     2140     2101   
+                                         GEOM     BASIS   MCVARS     RHF     MCSCF     RHF  
+
+ PROGRAMS   *        TOTAL       RHF     MCSCF       RHF       INT
+ CPU TIMES  *         1.31      0.01      0.12      0.03      1.03
+ REAL TIME  *         1.97 SEC
+ DISK USED  *        34.45 MB      
+ **********************************************************************************************************************************
+
+
+ PROGRAM * CCSD (Unrestricted open-shell coupled cluster)     Authors: C. Hampel, H.-J. Werner, 1991, M. Deegan, P.J. Knowles, 1992
+
+
+ Convergence thresholds:  THRVAR = 1.00D-08  THRDEN = 1.00D-06
+
+ Number of core orbitals:           9 (   3   2   2   0   2   0   0   0 )
+ Number of active  orbitals:        6 (   3   0   0   1   0   1   1   0 )
+ Number of external orbitals:      53 (  12   8   8   5   8   5   5   2 )
+
+ Number of N-1 electron functions:               6
+ Number of N-2 electron functions:              15
+ Number of singly external CSFs:                63
+ Number of doubly external CSFs:              3177
+ Total number of CSFs:                        3240
+
+ Molecular orbitals read from record     2101.2  Type=RHF/CANONICAL (state 1.1)
+
+ Integral transformation finished. Total CPU:   0.01 sec, npass=  1  Memory used:   0.16 MW
+
+ Starting RMP2 calculation
+
+ ITER.      SQ.NORM     CORR.ENERGY   TOTAL ENERGY   ENERGY CHANGE        DEN1      VAR(S)    VAR(P)  DIIS     TIME
+   1      1.02666963    -0.09274234 -1043.44842438    -0.09274234    -0.00034087  0.11D-19  0.16D-03  1  1     0.01
+   2      1.02705538    -0.09310974 -1043.44879177    -0.00036739    -0.00000085  0.28D-21  0.61D-06  2  2     0.01
+   3      1.02707398    -0.09311923 -1043.44880127    -0.00000950    -0.00000000  0.47D-23  0.18D-08  3  3     0.01
+   4      1.02707440    -0.09311929 -1043.44880132    -0.00000006    -0.00000000  0.73D-25  0.50D-11  4  4     0.01
+
+ Norm of t1 vector:      0.00000000      S-energy:    -0.00000000      T1 diagnostic:  0.00000000
+ Norm of t2 vector:      0.16454302      P-energy:    -0.09311929
+                                         Alpha-Beta:   0.00000000
+                                         Alpha-Alpha: -0.09311929
+                                         Beta-Beta:    0.00000000
+
+ Spin contamination <S**2-Sz**2-Sz>     0.00000000
+  Reference energy                  -1043.355682034293
+  RHF-RMP2 correlation energy          -0.093119290137
+ !RHF-RMP2 energy                   -1043.448801324429
+
+ Starting UCCSD calculation
+
+ ITER.      SQ.NORM     CORR.ENERGY   TOTAL ENERGY   ENERGY CHANGE        DEN1      VAR(S)    VAR(P)  DIIS     TIME
+   1      1.02962013    -0.09655654 -1043.45223858    -0.09655654    -0.00186711  0.74D-03  0.43D-03  1  1     0.03
+   2      1.03302283    -0.09844160 -1043.45412363    -0.00188505    -0.00019742  0.16D-03  0.40D-04  2  2     0.04
+   3      1.03548327    -0.09910378 -1043.45478582    -0.00066218    -0.00001672  0.21D-04  0.16D-05  3  3     0.06
+   4      1.03633984    -0.09924802 -1043.45493005    -0.00014424    -0.00000103  0.76D-06  0.37D-06  4  4     0.08
+   5      1.03643999    -0.09925331 -1043.45493535    -0.00000530    -0.00000010  0.10D-06  0.26D-07  5  5     0.09
+   6      1.03649368    -0.09926219 -1043.45494422    -0.00000888    -0.00000001  0.63D-08  0.16D-08  6  6     0.11
+   7      1.03648800    -0.09926097 -1043.45494300     0.00000122    -0.00000000  0.65D-09  0.14D-09  6  1     0.13
+   8      1.03649138    -0.09926164 -1043.45494367    -0.00000067    -0.00000000  0.52D-10  0.23D-11  6  2     0.14
+
+ Norm of t1 vector:      0.06318592      S-energy:     0.00000000      T1 diagnostic:  0.01824020
+                                                                       D1 diagnostic:  0.02648521
+ Norm of t2 vector:      0.18027455      P-energy:    -0.09926164
+                                         Alpha-Beta:   0.00000000
+                                         Alpha-Alpha: -0.09926164
+                                         Beta-Beta:    0.00000000
+
+ Spin contamination <S**2-Sz**2-Sz>     0.00000000
+ 
+
+ RESULTS
+ =======
+
+  Reference energy                  -1043.355682034293
+  UCCSD singles energy                  0.000000000000
+  UCCSD pair energy                    -0.099261638320
+  UCCSD correlation energy             -0.099261638319
+ 
+ !RHF-UCCSD energy                  -1043.454943672612
+
+ Program statistics:
+
+ Available memory in ccsd:               999999552
+ Min. memory needed in ccsd:                 36172
+ Max. memory used in ccsd:                   41677
+ Max. memory used in cckext:                 68450 ( 8 integral passes)
+ Max. memory used in cckint:                159475 ( 1 integral passes)
+
+
+
+ **********************************************************************************************************************************
+ DATASETS  * FILE   NREC   LENGTH (MB)   RECORD NAMES
+              1      20       22.26       500      610      700      900      950      970     1000      129      960     1100   
+                                          VAR    BASINP    GEOM    SYMINP    ZMAT    AOBASIS   BASIS     P2S    ABASIS      S 
+                                         1400     1410     1200     1210     1080     1600     1650     1300     1700     1380   
+                                           T        V       H0       H01     AOSYM     SMH    MOLCAS    ERIS     OPER     JKOP   
+
+              2       6        7.81       700     1000      520     2100     2140     2101   
+                                         GEOM     BASIS   MCVARS     RHF     MCSCF     RHF  
+
+ PROGRAMS   *        TOTAL     UCCSD       RHF     MCSCF       RHF       INT
+ CPU TIMES  *         1.48      0.17      0.01      0.12      0.03      1.03
+ REAL TIME  *         2.18 SEC
+ DISK USED  *        34.45 MB      
+ **********************************************************************************************************************************
+
+
+ PROGRAM * CCSD (Unrestricted open-shell coupled cluster)     Authors: C. Hampel, H.-J. Werner, 1991, M. Deegan, P.J. Knowles, 1992
+
+
+ Convergence thresholds:  THRVAR = 1.00D-08  THRDEN = 1.00D-06
+
+ CCSD(T)     terms to be evaluated (factor= 1.000)
+
+
+ Number of core orbitals:           9 (   3   2   2   0   2   0   0   0 )
+ Number of active  orbitals:        6 (   3   0   0   1   0   1   1   0 )
+ Number of external orbitals:      53 (  12   8   8   5   8   5   5   2 )
+
+ Memory could be reduced to 0.62 Mwords without degradation in triples
+
+ Number of N-1 electron functions:               6
+ Number of N-2 electron functions:              15
+ Number of singly external CSFs:                63
+ Number of doubly external CSFs:              3177
+ Total number of CSFs:                        3240
+
+ Molecular orbitals read from record     2101.2  Type=RHF/CANONICAL (state 1.1)
+
+ Integral transformation finished. Total CPU:   0.01 sec, npass=  1  Memory used:   0.16 MW
+
+ Starting RMP2 calculation
+
+ ITER.      SQ.NORM     CORR.ENERGY   TOTAL ENERGY   ENERGY CHANGE        DEN1      VAR(S)    VAR(P)  DIIS     TIME
+   1      1.02666963    -0.09274234 -1043.44842438    -0.09274234    -0.00034087  0.11D-19  0.16D-03  1  1     0.01
+   2      1.02705538    -0.09310974 -1043.44879177    -0.00036739    -0.00000085  0.28D-21  0.61D-06  2  2     0.01
+   3      1.02707398    -0.09311923 -1043.44880127    -0.00000950    -0.00000000  0.47D-23  0.18D-08  3  3     0.01
+   4      1.02707440    -0.09311929 -1043.44880132    -0.00000006    -0.00000000  0.73D-25  0.50D-11  4  4     0.01
+
+ Norm of t1 vector:      0.00000000      S-energy:    -0.00000000      T1 diagnostic:  0.00000000
+ Norm of t2 vector:      0.16454302      P-energy:    -0.09311929
+                                         Alpha-Beta:   0.00000000
+                                         Alpha-Alpha: -0.09311929
+                                         Beta-Beta:    0.00000000
+
+ Spin contamination <S**2-Sz**2-Sz>     0.00000000
+  Reference energy                  -1043.355682034293
+  RHF-RMP2 correlation energy          -0.093119290137
+ !RHF-RMP2 energy                   -1043.448801324429
+
+ Starting UCCSD calculation
+
+ ITER.      SQ.NORM     CORR.ENERGY   TOTAL ENERGY   ENERGY CHANGE        DEN1      VAR(S)    VAR(P)  DIIS     TIME
+   1      1.02962013    -0.09655654 -1043.45223858    -0.09655654    -0.00186711  0.74D-03  0.43D-03  1  1     0.03
+   2      1.03302283    -0.09844160 -1043.45412363    -0.00188505    -0.00019742  0.16D-03  0.40D-04  2  2     0.04
+   3      1.03548327    -0.09910378 -1043.45478582    -0.00066218    -0.00001672  0.21D-04  0.16D-05  3  3     0.06
+   4      1.03633984    -0.09924802 -1043.45493005    -0.00014424    -0.00000103  0.76D-06  0.37D-06  4  4     0.07
+   5      1.03643999    -0.09925331 -1043.45493535    -0.00000530    -0.00000010  0.10D-06  0.26D-07  5  5     0.09
+   6      1.03649368    -0.09926219 -1043.45494422    -0.00000888    -0.00000001  0.63D-08  0.16D-08  6  6     0.11
+   7      1.03648800    -0.09926097 -1043.45494300     0.00000122    -0.00000000  0.65D-09  0.14D-09  6  1     0.12
+   8      1.03649138    -0.09926164 -1043.45494367    -0.00000067    -0.00000000  0.52D-10  0.23D-11  6  2     0.14
+
+ Norm of t1 vector:      0.06318592      S-energy:     0.00000000      T1 diagnostic:  0.01824020
+                                                                       D1 diagnostic:  0.02648521
+ Norm of t2 vector:      0.18027455      P-energy:    -0.09926164
+                                         Alpha-Beta:   0.00000000
+                                         Alpha-Alpha: -0.09926164
+                                         Beta-Beta:    0.00000000
+
+ Spin contamination <S**2-Sz**2-Sz>     0.00000000
+
+ Memory could be reduced to 0.69 Mwords without degradation in triples
+ 
+
+ RESULTS
+ =======
+
+  Reference energy                  -1043.355682034293
+  UCCSD singles energy                  0.000000000000
+  UCCSD pair energy                    -0.099261638320
+  UCCSD correlation energy             -0.099261638319
+  Triples (T) contribution             -0.002689379620
+  Total correlation energy             -0.101951017939
+ 
+  RHF-UCCSD energy                  -1043.454943672612
+  RHF-UCCSD[T] energy               -1043.457875403646
+  RHF-UCCSD-T energy                -1043.457480751216
+ !RHF-UCCSD(T) energy               -1043.457633052232
+
+ Program statistics:
+
+ Available memory in ccsd:               999999552
+ Min. memory needed in ccsd:                 36172
+ Max. memory used in ccsd:                   41677
+ Max. memory used in cckext:                 68450 ( 8 integral passes)
+ Max. memory used in cckint:                159475 ( 1 integral passes)
+
+
+
+ **********************************************************************************************************************************
+ DATASETS  * FILE   NREC   LENGTH (MB)   RECORD NAMES
+              1      20       22.26       500      610      700      900      950      970     1000      129      960     1100   
+                                          VAR    BASINP    GEOM    SYMINP    ZMAT    AOBASIS   BASIS     P2S    ABASIS      S 
+                                         1400     1410     1200     1210     1080     1600     1650     1300     1700     1380   
+                                           T        V       H0       H01     AOSYM     SMH    MOLCAS    ERIS     OPER     JKOP   
+
+              2       6        7.81       700     1000      520     2100     2140     2101   
+                                         GEOM     BASIS   MCVARS     RHF     MCSCF     RHF  
+
+ PROGRAMS   *        TOTAL  UCCSD(T)     UCCSD       RHF     MCSCF       RHF       INT
+ CPU TIMES  *         1.66      0.18      0.17      0.01      0.12      0.03      1.03
+ REAL TIME  *         2.42 SEC
+ DISK USED  *        35.31 MB      
+ **********************************************************************************************************************************
+
+ UCCSD(T)/cc-pVTZ energy=  -1043.457633052232
+
+        UCCSD(T)        UCCSD           RHF-SCF         MCSCF           RHF-SCF 
+  -1043.45763305  -1043.45494367  -1043.35568203  -1043.35568203  -1039.57486708
+ **********************************************************************************************************************************
+ Molpro calculation terminated
+ Variable memory released
